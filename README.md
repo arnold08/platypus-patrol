@@ -14,10 +14,11 @@ Open `index.html` in a browser, or turn on GitHub Pages (Settings → Pages → 
 | --- | --- |
 | `index.html` | The gamebook website: cover, warning page, and every story page and ending |
 | `img/` | The 149 illustrations, one per page (`page-001.jpg` to `page-149.jpg`) |
-| `story/platypus-patrol-draft-2.md` | The full Draft 2 text, using the writing numbering (scenes 1 to 39, detours like 16A, endings E1 to E61) plus the illustration prompts |
+| `story/the-platypus-patrol-and-the-secret-recipe.md` | The full story, using the writing numbering (scenes 1 to 39, detours like 16A, endings E1 to E61) |
+| `picture-kit/illustration-prompts.md` | The illustration prompts, one per page, with the style block and cast sheets |
 | `picture-kit/` | Scripts and prompts that generated the illustrations with the Gemini API batch mode (see its README) |
 
-The website shuffles the page numbers so readers can't tell a dead end is coming. `picture-kit/prompts.json` maps each website page number to its scene in the draft (`draft_label`).
+The website shuffles the page numbers so readers can't tell a dead end is coming. `picture-kit/prompts.json` maps each website page number to its scene in the story (`draft_label`).
 
 ## Picture kit
 
