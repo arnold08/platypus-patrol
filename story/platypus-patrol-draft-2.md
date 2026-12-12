@@ -329,7 +329,7 @@ He kept it. He's not sure why.
 
 ### E2B: The Quick Dip
 
-*\[Spot illustration: Felix floating blissfully on his back in full scout uniform, eyes closed, as the sky above him turns orange.\]*
+*\[Spot illustration: Felix floating blissfully on his back in an outdoor public swimming pool, in full scout uniform, eyes closed. Clear blue pool water with lane ropes, white pool edges and a lifeguard chair in the corner, a gum tree beyond the fence, and the evening sky above turning orange. A pool, not a river.\]*
 
 *Five minutes,* thought Felix. *Then I'll go.*
 
@@ -4385,7 +4385,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **E2: Deep End (spot, 1:1).** Felix waist-deep in the pool, surrounded by toddlers in floaties, holding a foam noodle, looking betrayed.
 
-**E2B: The Quick Dip (spot, 1:1).** Felix floating blissfully on his back in full scout uniform, eyes closed, as the sky above him turns orange.
+**E2B: The Quick Dip (spot, 1:1).** Felix floating blissfully on his back in an outdoor public swimming pool, in full scout uniform, eyes closed. Clear blue pool water with lane ropes, white pool edges and a lifeguard chair in the corner, a gum tree beyond the fence, and the evening sky above turning orange. A pool, not a river.
 
 **E3: Dinner Duty (spot, 1:1).** Felix at the kitchen sink, staring up at a mountain of dirty dishes that nearly reaches the ceiling.
 
