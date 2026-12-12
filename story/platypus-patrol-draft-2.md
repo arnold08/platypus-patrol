@@ -134,7 +134,7 @@ He was on Albert Street, one stop early, with six dollars, a mouth like a sandpi
 
 His watch buzzed. A voice message from Bianca. He held his wrist to his ear.
 
-"*Felix. It's six. You're not here. We are going without you.*" She sounded like she was power-walking. "*Cook-off is next Saturday. The original Platypus Mac and Cheese recipe is in the old time capsule on the island, so we are getting it TODAY. Hamish's waiting for you with a clue, because he refuses to just TELL people things, and if you're late one more time I swear you are on dishes until you are thirty.*"
+"*Felix. It's six. You're not here. We are going without you.*" She sounded like she was power-walking. "*The cook-off is coming up. The original Platypus Mac and Cheese recipe is in the old time capsule on the island, so we are getting it TODAY. Hamish's waiting for you with a clue, because he refuses to just TELL people things, and if you're late one more time I swear you are on dishes until you are thirty.*"
 
 Felix pressed the button and talked into his wrist. "Sorry! On my way! Where's Hamish?"
 
@@ -208,7 +208,7 @@ Bianca.
 >
 > *It is 6:03. You are late. We have started without you.*
 >
-> *As you KNOW (because I explained it at the last meeting while you were "resting your eyes"), the jamboree cook-off is next Saturday. The Platypus Patrol has not won since the time capsule was buried, which was AGES ago. The only way we win is with the original Platypus Mac and Cheese recipe. It is in the time capsule. We are taking kayaks out to the island to dig it up.*
+> *As you KNOW (because I explained it at the last meeting while you were "resting your eyes"), the jamboree cook-off is coming up. The Platypus Patrol has not won since the time capsule was buried, which was AGES ago. The only way we win is with the original Platypus Mac and Cheese recipe. It is in the time capsule. We are taking kayaks out to the island to dig it up.*
 >
 > *Hamish is waiting for you. He insisted on leaving a clue instead of just telling you where he is. I said this was a waste of time. He did not listen.*
 >
@@ -1459,7 +1459,7 @@ He bought them potato cakes and told them about his scouting days, which seemed 
 
 Bianca's dad picked them up at nine, looking extremely unimpressed.
 
-Big Mick had never seen a time capsule in his life. But the following Saturday, the entire Grey Nomads club turned up to cheer at the jamboree.
+Big Mick had never seen a time capsule in his life. But on the day of the cook-off, the entire Grey Nomads club turned up to cheer at the jamboree.
 
 They were very loud.
 
@@ -1497,7 +1497,7 @@ The owner of the Codfather grinned. Slowly.
 
 "*That,*" he said, "is Bernie. Same table every Thursday since before I owned the place. Out the front."
 
-At the corner table outside, under the flickering red sign, an old man was eating flake and chips from a paper parcel.
+At the corner table outside, under the flickering red sign, an old man was eating flake and chips from a paper parcel. Judging by the empty ones beside him, it wasn't his first.
 
 Bushy white eyebrows. Faded navy jacket.
 
@@ -1527,7 +1527,7 @@ Bianca stared at the sleeve. Then at the rusty plate in her hands. Then back at 
 
 "Course you are."
 
-"Mr Walsh." Bianca used her most patrol-leader voice. "Where is the time capsule? We need the recipe. The cook-off is next Saturday, and we haven't won in…" She looked at the sleeve again, and did the maths. "Fifty years."
+"Mr Walsh." Bianca used her most patrol-leader voice. "Where is the time capsule? We need the recipe. The cook-off is coming up, and we haven't won in…" She looked at the sleeve again, and did the maths. "Fifty years."
 
 Bernie went quiet. He looked down at his chips.
 
@@ -1644,7 +1644,7 @@ At the very top, underlined three times, were two words:
 
 *\[Illustration: Saturday morning in the scout hall. The four scouts lean over a trestle table where the faded mac and cheese packet lies flat, its back crammed with tiny handwriting in five different pens. Bianca has a magnifying glass. Hamish has a doughnut. A square of folded chip paper sits beside the packet.\]*
 
-Nobody slept much.
+Nobody slept much on Thursday night. Or on Friday night.
 
 By nine o'clock on Saturday morning, the whole Platypus Patrol was sitting round a trestle table in the scout hall, staring at the back of a fifty-year-old mac and cheese packet.
 
@@ -1687,7 +1687,7 @@ The writing on the packet was tiny, squeezed round the faded cooking instruction
 
 Everyone looked at him.
 
-Felix picked up Bernie's square of chip paper. He'd unfolded it about forty times since last night. It was greasy, smelled of vinegar, and had nothing on it.
+Felix picked up Bernie's square of chip paper. He'd unfolded it about forty times since Thursday. It was greasy, smelled of vinegar, and had nothing on it.
 
 Except, in the corner, in tiny pencil, two words: *Good luck.*
 
@@ -3283,9 +3283,9 @@ He'd just never been brave enough to come through the gate on his own.
 
 The silence went on. And on.
 
-Felix knew how this went. It was exactly like arriving at the scout hall forty minutes late, and standing outside, not wanting to open the door.
+Felix knew how this went. It was exactly like getting to the scout hall late, finding everyone gone, and wanting to just turn round and go home.
 
-*If Felix tells them, out loud, about being late on Saturday, and how it only got fixed when he showed up anyway, turn to* **30**.
+*If Felix tells them, out loud, about being late on Thursday, and how it only got fixed when he showed up anyway, turn to* **30**.
 
 *If Felix decides this is private, and quietly leads the patrol away, turn to* **E48**.
 
@@ -3311,7 +3311,7 @@ And whatever was in Polly's shed stayed in Polly's shed.
 
 *\[Illustration: the reunion in the community garden, golden late afternoon. Bernie and Polly side by side on a garden bench. Kat with her camera raised. Stevo in his floury apron, mid-laugh. Felix holding up his wrist, where a cheerful old man in a café apron (Davo) waves from the smartwatch screen. In the middle of them all, on an upturned crate, a small golden platypus statue, with one chipped corner showing white underneath.\]*
 
-"I was late on Saturday," said Felix.
+"I was late on Thursday," said Felix.
 
 Everyone looked at him. Including Bernie. Including Polly.
 
