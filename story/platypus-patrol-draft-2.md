@@ -1097,7 +1097,7 @@ The hole was about a metre deep. At the bottom: roots, rocks, and one very confu
 
 "I followed the map *exactly*." She held up an old photocopy, so faded it looked like a ghost. An X sat in the middle of the island, beside a big gum tree. "Right here. Under the third root. But all I found was *this*."
 
-She held out a small metal plate, rusted orange. In the middle, a platypus inside a circle: their troop badge. Around the edge, in worn stamped letters:
+She held out a small metal plate, rusted orange. In the middle, a platypus inside a circle: their patrol badge. Around the edge, in worn stamped letters:
 
 > *THE PLATYPUS IS MOVED.*\
 *ONLY ONE WHO WEARS OUR YEAR*\
@@ -4467,7 +4467,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **10, page 2 (3:4).** The scout hall at night under a single floodlight. The flagpole leans slightly to the left. Bianca holds a torch, Hamish and Sparks hold shovels, and Bernie points at the base of the flagpole while Felix digs.
 
-**10, page 3 (3:4).** The patrol on the scout hall steps, crowded round the open biscuit tin by torchlight. Bianca holds up a small recipe card, frozen in disbelief. Hamish is starting to laugh. In the tin: a woggle, a badge, a squashed muesli bar and a faded, empty mac and cheese packet. Behind them, the gate is swinging gently.
+**10, page 3 (3:4).** The patrol on the steps of the 1st Riverside scout hall (any sign on the hall says "1st Riverside Scouts", never "Platypus Patrol"), crowded round the open biscuit tin by torchlight. Bianca holds up a small recipe card, frozen in disbelief. Hamish is starting to laugh. In the tin: a woggle, a badge, a squashed muesli bar and a faded, empty mac and cheese packet. Behind them, the gate is swinging gently.
 
 ### Act Two: The Back of the Packet
 
