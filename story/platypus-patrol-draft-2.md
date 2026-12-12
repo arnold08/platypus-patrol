@@ -3705,7 +3705,7 @@ On the whole, Felix felt, it might have been better not to tell him.
 
 ### 34
 
-*\[Illustration: early morning at Col's boathouse. A little fleet sets out on the brown, glassy river: the Platypus Patrol in two double kayaks, Jaz and Dimitri in a green kayak, and Bernie and Polly in an old wooden canoe with Gus perched grumpily in the middle. Everyone wears a life jacket. Col stands on the jetty, pointing upstream round a wide bend. To the left of the bend, a tempting gap opens into a patch of tall reeds.\]*
+*\[Illustration: early morning at Col's boathouse. A little fleet sets out on the glassy river: the Platypus Patrol in two double kayaks, Jaz and Dimitri in a green kayak, and Bernie and Polly in an old wooden canoe with Gus perched grumpily in the middle. Every single person in every boat, including both paddlers in each kayak, wears an orange life jacket. The river water is a deep green-blue, darker in the shade and reflecting the sky, like the river on the cover; not muddy brown. Col's boathouse behind him is a little wooden building painted bright swimming-pool blue. Col stands on the jetty, pointing upstream round a wide bend. To the left of the bend, a tempting gap opens into a patch of tall reeds.\]*
 
 On Saturday morning, Felix arrived at Col's boathouse at 6:45am.
 
@@ -4421,7 +4421,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **6, page 1 (3:4).** Felix and Sparks pushing off from the jetty in a red double kayak, paddles clashing, while Hamish lounges on a pile of life jackets with an icy pole and Col waves.
 
-**6, page 2 (3:4).** The brown river in golden evening light. Felix and Sparks in a red double kayak; Sparks, in front, points confidently upstream with her paddle. Felix, behind, holds a laminated map. A gum leaf drifts by. In the distance, a rowing eight heads their way.
+**6, page 2 (3:4).** A wide river in golden evening light. The river water is a deep green-blue, darker in the shade and reflecting the sky, like the river on the cover; not muddy brown. Felix and Sparks in a red double kayak; Sparks, in front, points confidently upstream with her paddle. Felix, behind, holds a laminated map. A gum leaf drifts by. In the distance, a rowing eight heads their way.
 
 **E10: Wrong Way (spot, 1:1).** The red kayak pulled up beside a white riverside marquee strung with fairy lights. Felix and Sparks stand at the back of a wedding reception in life jackets, holding slices of cake.
 
@@ -4625,7 +4625,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **E53: Front Desk (spot, 1:1).** A huge, shiny glass office lobby with a giant "SERTED GROUP" sign. The four scouts stand tiny in the middle of it, facing a receptionist behind an enormous marble desk.
 
-**34 (3:4).** Early morning at Col's boathouse. A little fleet sets out on the brown, glassy river: the Platypus Patrol in two double kayaks, Jaz and Dimitri in a green kayak, and Bernie and Polly in an old wooden canoe with Gus perched grumpily in the middle. Everyone wears a life jacket. Col stands on the jetty, pointing upstream round a wide bend. To the left of the bend, a tempting gap opens into a patch of tall reeds.
+**34 (3:4).** Early morning at Col's boathouse. A little fleet sets out on the glassy river: the Platypus Patrol in two double kayaks, Jaz and Dimitri in a green kayak, and Bernie and Polly in an old wooden canoe with Gus perched grumpily in the middle. Every single person in every boat, including both paddlers in each kayak, wears an orange life jacket. The river water is a deep green-blue, darker in the shade and reflecting the sky, like the river on the cover; not muddy brown. Col's boathouse behind him is a little wooden building painted bright swimming-pool blue. Col stands on the jetty, pointing upstream round a wide bend. To the left of the bend, a tempting gap opens into a patch of tall reeds.
 
 **E54: Reed All About It (spot, 1:1).** Two kayaks wedged in thick grey mud among the reeds, the patrol sitting in them helplessly, all covered in mud splatters. Col approaches in a tinny with a tow rope, shaking his head. In the distance, the green Footscray kayak glides past on the main river.
 
