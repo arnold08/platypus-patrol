@@ -192,7 +192,7 @@ Most days, it almost felt worth it.
 
 *\[Illustration: the scout hall's green double doors, padlocked, with a note taped on: neat handwriting at the top, messy felt-tip and an ice cream doodle at the bottom. The flagpole beside the hall leans slightly to the left.\]*
 
-The 14th Riverside Scout Hall was a squat brick building with a tin roof and a flagpole that leaned slightly to the left, like it was trying to overhear something.
+The 1st Riverside Scout Hall was a squat brick building with a tin roof and a flagpole that leaned slightly to the left, like it was trying to overhear something.
 
 Felix had been coming here since he was a Joey. He knew every crack in the footpath. He knew which gum tree dropped sap on your head (the left one, always the left one).
 
@@ -1705,7 +1705,7 @@ Except, in the corner, in tiny pencil, two words: *Good luck.*
 
 "From when, though?" said Sparks. "We don't even know what year they buried it."
 
-That was true. Bernie's sleeve had the year on it. But nobody had thought to write it down before he vanished. Felix was starting to really dislike vanishing.
+That was true. Bernie's sleeve had the year on it. But it had been dark, and everyone had been staring at the eyebrows, and now nobody could agree what it said. Bianca said 1974. Hamish said 1967. Sparks said "a seven, definitely a seven, or maybe a one." Nobody had thought to write it down before he vanished. Felix was starting to really dislike vanishing.
 
 "Fifty years, the capsule said," said Bianca. "So, roughly… the 1970s. We find a Melway from the 70s."
 
@@ -1997,7 +1997,7 @@ Everyone looked at Felix.
 
 > **FELIX'S NOTES: Things I know about the year**
 >
-> 1. The capsule lid said DO NOT OPEN FOR 50 YEARS. And Bianca opened it this year. Right on time.
+> 1. The capsule lid said DO NOT OPEN FOR 50 YEARS. And Bianca opened it this year. But nobody knows if that was right on time, or early, or late.
 > 2. Bernie's sleeve had the year stitched on it.
 > 3. I did not look at the sleeve properly. (See: Things I Regret.)
 
@@ -2364,7 +2364,7 @@ It was leaning over a completely different one.
 
 > **FELIX'S NOTES: Things that lean**
 >
-> 1. The scout hall flagpole. (Hiding a time capsule for twenty years.)
+> 1. The scout hall flagpole. (Hiding a time capsule for fifty years.)
 > 2. This lamp post.
 > 3. That's it. That's the list. But it's a good list.
 
@@ -2929,7 +2929,7 @@ Her finger stopped at the girl with the map. Her face softened.
 
 "And that's… oh, she was the quiet one. Always drawing maps. Pol…" She shook her head. "It's gone. Isn't that awful? Fifty years."
 
-Sparks leaned toward Felix and whispered, "She worked for a *newspaper*. Look at all these photos. Maybe she knew about the treasure all along. Maybe she's hiding something."
+Sparks leaned toward Felix and whispered, "She's got photos of the *newspaper*. Maybe she knew about the treasure all along. Maybe she's hiding something."
 
 Felix looked at the walls. The river in flood. The photos of the old *Riverside Gazette* building, with its windows boarded up.
 
@@ -3249,7 +3249,7 @@ She sat down on an upturned bucket outside her shed, and told them.
 
 It was the summer of 1977. The big flood. The river came up over the park, over the paths, right up to the old stone wall.
 
-"I was terrified it would wash the whole thing away," said Polly. "Fifty paces from the lamp post, and the river was *right there*. So I went down at night, in my raincoat, with a torch and my dad's garden spade, and I dug it up."
+"I was terrified it would wash the whole thing away," said Polly. "Thirty paces from the lion, and the river was *right there*. So I went down at night, in my raincoat, with a torch and my dad's crowbar, and I got it out."
 
 "On your own?" said Sparks.
 
@@ -3349,7 +3349,7 @@ The five were together again.
 
 Then Polly went into her shed.
 
-She came out holding something wrapped in an old scout scarf. Purple and gold. The Platypus Patrol colours.
+She came out holding something wrapped in an old scout scarf. Blue, with brown edging. The Platypus Patrol colours.
 
 She put it on an upturned crate, in the middle of them all, and unwrapped it.
 
@@ -3579,7 +3579,7 @@ The State Library had a reading room so big it made Felix feel like an ant.
 
 A librarian with very kind eyes took them downstairs to a room full of old machines. She explained that every page of the *Riverside Gazette* had been photographed onto tiny film, and you could read it on a screen.
 
-"Fifty years of Gazettes," said Bianca, with the expression of someone in love.
+"Every Gazette ever printed," said Bianca, with the expression of someone in love.
 
 They started scrolling.
 
@@ -3597,7 +3597,7 @@ There was no photo. Just one short paragraph. A Mr Frank Wordsworth, founder of 
 
 > **FELIX'S NOTES: The island**
 >
-> We buried a time capsule there. We dug one up there. I have now been to it more times than the dentist.
+> Last time we went there, we dug a big hole and found nothing. I am hoping this time goes better.
 
 Bianca's hand hovered over the scroll button. "We should keep going," she said. "There could be more. A photo. A map. We've only done 1965. There's 1966, 1967…"
 
@@ -3919,7 +3919,7 @@ Inside was a rolled-up sheet of thick old paper. Felix unrolled it on top of the
 
 **DEED OF GIFT**
 
-*I, Francis Wordsworth, owner of this island, hereby give it to the Scouts of the river, and to every child who comes after them, for cooking, for games, and for friendship. Forever.*
+*I, Francis Wordsworth, owner of this island, hereby give it to the Scouts of the river, and to every child who comes after them, for cooking, for games, and for friendship. Forever. Signed this first day of March, 1965.*
 
 At the bottom were two signatures.
 
@@ -4047,7 +4047,7 @@ He stood with the others. He made his voice as calm as he could.
 
 Then he lifted his wrist, pressed his watch, and said, "Polly. Bernie. We're at the 1965 stone. The Baron's here. Can you come?"
 
-It took less than a minute. Bernie came first, moving faster than Felix had known he could. Then Polly, with her trowel still in her belt. Then Gus. Then Col, who folded his arms and stood next to the speedboat in a way that made the surveyor take a step back.
+It took less than a minute. Bernie came first, moving faster than Felix had known he could. Then Polly, with her trowel still in her belt. Then Gus. And then Col, puttering round the point in his tinny, because he had followed them up the river to keep an eye on things. He tied up next to the speedboat, folded his arms, and stood there in a way that made the surveyor take a step back.
 
 The Baron looked at them all. He did not seem worried. He smiled a thin, dry smile.
 
