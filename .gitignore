@@ -1,0 +1,9 @@
+# picture kit working files
+picture-kit/cast/
+picture-kit/pictures/
+picture-kit/batch_requests.jsonl
+picture-kit/batch_job.json
+picture-kit/failed.txt
+picture-kit/settings_found.json
+__pycache__/
+.env
