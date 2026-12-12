@@ -192,7 +192,7 @@ Most days, it almost felt worth it.
 
 *\[Illustration: the scout hall's green double doors, padlocked, with a note taped on: neat handwriting at the top, messy felt-tip and an ice cream doodle at the bottom. The flagpole beside the hall leans slightly to the left.\]*
 
-The 1st Riverside Scout Hall was a squat brick building with a tin roof and a flagpole that leaned slightly to the left, like it was trying to overhear something.
+The 1st Riverside Scout Hall was a squat weatherboard building with a tin roof and a flagpole that leaned slightly to the left, like it was trying to overhear something.
 
 Felix had been coming here since he was a Joey. He knew every crack in the footpath. He knew which gum tree dropped sap on your head (the left one, always the left one).
 
@@ -531,7 +531,7 @@ Hamish claimed his free ice cream anyway.
 
 ### 4
 
-*\[Illustration: a hot street corner outside the milk bar. A battered blue scooter leans on the window. A tram stop sign reads NEXT TRAM 12 MIN. A shady river trail runs off between gum trees, and a narrow back lane disappears between fences, barbecue smoke rising.\]*
+*\[Illustration: a hot street corner outside the milk bar. A battered blue scooter leans on the window. A tram stop sign reads NEXT TRAM 12 MIN. A shady river trail runs off between gum trees, and a narrow back lane disappears between fences, barbecue smoke rising. Only Felix and Hamish are here, with Trish in the doorway: Bianca and Sparks are NOT in this picture.\]*
 
 They burst out of Trish's into the heat.
 
@@ -993,7 +993,7 @@ From somewhere deep in the trees came a voice. Faint, but clear.
 
 It echoed off every tree at once. It could have come from anywhere.
 
-Above them, the shining eyes blinked.
+Above them, in the branches, a pair of shining eyes blinked.
 
 *If Felix follows the red tape, turn to* **8**.
 
@@ -1195,11 +1195,11 @@ Low in the west, one very bright light was shining.
 
 ### 8B
 
-*\[Illustration: the muddy southern tip of the island at night. Felix stands waist-deep in reeds, triumphantly hauling the yellow kayak free by its rope. Bianca and Sparks cheer from the bank. The Southern Cross hangs above them.\]*
+*\[Illustration: the muddy southern tip of the island at night. Felix stands waist-deep in reeds, triumphantly hauling the yellow kayak free by its rope. Bianca and Sparks cheer from the bank. The Southern Cross lies on its side in the sky above them.\]*
 
 Felix held up his arm and measured the sky.
 
-Top star. Bottom star. One length out into the dark. Two. Three. Four. A little bit more.
+Along the long arm of the Cross, out into the dark. Then out from between the Pointers, at right angles, until the two lines met.
 
 Then he dropped his hand straight down to where the treetops met the sky.
 
@@ -1535,7 +1535,7 @@ Bernie went quiet. He looked down at his chips.
 
 "*WHY?*" said all four scouts at once.
 
-Bernie screwed up his chip paper and stood, slowly, the way old people do after sitting too long.
+"Men in suits," said Bernie. "Turned up on the island one day with measuring tapes. I didn't like the look of them." He screwed up his chip paper and stood, slowly, the way old people do after sitting too long.
 
 "Easier to show you," he said. "Come on. It's not far."
 
@@ -1747,7 +1747,7 @@ Then he made them replant every single petunia.
 
 ### 11A
 
-*\[Illustration: the patrol sitting at an outdoor table outside the Codfather in the morning sun, with one scoop of chips between four. The owner leans on the doorframe, tea towel over his shoulder, pointing his tongs down the street toward the milk bar.\]*
+*\[Illustration: the patrol sitting at an outdoor table outside the Codfather in the morning sun, with one scoop of chips between four. The owner leans on the doorframe, tea towel over his shoulder, pointing his tongs down the street toward the milk bar. The Codfather's owner is a big man with tattooed forearms, short grey hair and a stained apron.\]*
 
 The Codfather was only just opening.
 
@@ -1781,7 +1781,7 @@ Hamish's eyes went to the chips. The chips were still hot. The sun was warm. Ber
 
 ### E22: Chip Off the Old Block
 
-*\[Spot illustration: the four scouts slumped at an outdoor table outside the Codfather, surrounded by empty chip papers, as the sun sets. The owner wipes the next table, shaking his head.\]*
+*\[Spot illustration: the four scouts slumped at an outdoor table outside the Codfather, surrounded by empty chip papers, as the sun sets. The owner wipes the next table, shaking his head. The Codfather's owner is a big man with tattooed forearms, short grey hair and a stained apron.\]*
 
 They waited at the Codfather.
 
@@ -2364,7 +2364,7 @@ It was leaning over a completely different one.
 
 > **FELIX'S NOTES: Things that lean**
 >
-> 1. The scout hall flagpole. (Hiding a time capsule for fifty years.)
+> 1. The scout hall flagpole. (Hiding a time capsule for twenty-odd years.)
 > 2. This lamp post.
 > 3. That's it. That's the list. But it's a good list.
 
@@ -2507,7 +2507,7 @@ He lay in bed and played the voice message over and over.
 
 "*You found it.*"
 
-At 11:47pm, he finally pressed reply and whispered into his wrist: "Mr Walsh? Is that you? Who is P.T.?"
+At 11:47pm, he finally pressed reply and whispered into his wrist: "Mr Walsh? Is that you? Who is P.T.?" He still had no idea how Bernie had got his number. Bianca swore it wasn't her. Hamish just said, "Locksmith," as if that explained everything.
 
 Nothing.
 
@@ -3197,7 +3197,7 @@ They crouched low and crept round the edge of the garden, toward the shed.
 
 Hamish was very bad at creeping.
 
-He tripped on a hose. He fell into the tomatoes. The tomatoes fell onto Felix. Felix fell into the stakes, which fell into the next row of tomatoes, which had been growing for four months for the local show.
+He tripped on a hose. He fell into the tomatoes. The tomatoes fell onto Felix. Felix fell into the stakes, which fell into the next row of tomatoes, which had been grown specially for the local show.
 
 When it was over, two scouts lay tangled in string and squashed tomatoes in the middle of a flattened garden bed.
 
@@ -4145,7 +4145,7 @@ The lawyer was smiling. Back in the seats, Sparks was mouthing, *THE DATE! SAY T
 
 The lawyer smiled.
 
-"Anyone can write a date on a piece of paper," she said. "Or carve it into a rock."
+"Anyone can write a date on a piece of paper," he said. "Or carve it into a rock."
 
 She talked for another forty minutes. About dates. About rocks. About the legal meaning of the word *forever*.
 
@@ -4169,7 +4169,7 @@ On the planning application, beside *Chairman*: the exact same sharp, spiky scra
 
 The chamber went silent. Then it went *very* loud.
 
-The mayor banged her gavel. The lawyer leaned over and whispered something urgent. Kat took about forty photos.
+The mayor banged his gavel. The lawyer leaned over and whispered something urgent. Kat took about forty photos.
 
 And Baron Andy Serted took off his dark glasses for the first time.
 
@@ -4365,7 +4365,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 ### Act One: The Secret Recipe
 
-**1, page 1 (3:4).** Felix on the front path of his house in blazing late-afternoon heat, squinting at his bike leaning against the wall, sweat dripping. At the end of the street, a tram glides past.
+**1, page 1 (3:4).** Felix in the driveway beside his own house in blazing late-afternoon heat, sweat dripping, squinting at his bike. The bike leans against the side wall of the house itself, under the eaves, next to a downpipe, a garden tap and the wheelie bins. The side of the house fills one side of the picture: a single-storey Melbourne house with a window and a little sun-faded blind. Beyond the front gate and the footpath, at the end of the street, a tram glides past. Not a fence or a footpath wall: the bike is against the house.
 
 **1, page 2 (3:4).** Felix slumped against a tram window, sweaty, earbuds in, squinting at his smartwatch. Beside him, an old man holds the strap. On the man's sleeve, small but clear: the platypus badge with "1976" stitched underneath. Through the window, a red sign: THE CODFATHER.
 
@@ -4379,7 +4379,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **2, page 1 (3:4).** The scout hall's green double doors, padlocked, with a note taped on: neat handwriting at the top, messy felt-tip and an ice cream doodle at the bottom. The flagpole beside the hall leans slightly to the left.
 
-**2, page 2 (3:4).** Felix on the footpath outside the scout hall, scratching his head, with three thought bubbles above him: a corner milk bar with an ice cream sign, an outdoor pool with a fish on its sign, and his couch with a slice of pizza.
+**2, page 2 (3:4).** Felix on the footpath outside the scout hall, a squat weatherboard building with a tin roof (not brick), scratching his head, with three thought bubbles above him: a corner milk bar with an ice cream sign, an outdoor pool with a fish on its sign, and his couch with a slice of pizza.
 
 **2A (3:4).** A packed outdoor pool. A swimming instructor with a white zinc stripe on her nose points straight at Felix and pushes a foam noodle into his hands. Toddlers in floaties stare from the shallow end. By the kiosk, a faded sign with an arrow: "ICY POLES: ASK TRISH!"
 
@@ -4399,7 +4399,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **E5: Brain Freeze (spot, 1:1).** Felix flat on his back on the milk bar floor clutching his forehead, surrounded by wrappers. Hamish eats another ice cream. Trish steps over Felix with a crate of milk.
 
-**4 (3:4).** A hot street corner outside the milk bar. A battered blue scooter leans on the window. A tram stop sign reads NEXT TRAM 12 MIN. A shady river trail runs off between gum trees, and a narrow back lane disappears between fences, barbecue smoke rising.
+**4 (3:4).** A hot street corner outside the milk bar. A battered blue scooter leans on the window. A tram stop sign reads NEXT TRAM 12 MIN. A shady river trail runs off between gum trees, and a narrow back lane disappears between fences, barbecue smoke rising. Only Felix and Hamish are here, with Trish in the doorway: Bianca and Sparks are NOT in this picture.
 
 **E6: Wrong Tram (spot, 1:1).** Felix and Hamish pressed against the window of a tram rattling between tall city towers, looking horrified, while a cheerful tourist beside them takes a selfie.
 
@@ -4443,7 +4443,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **8A, page 2 (3:4).** Night on the island jetty. Felix, Bianca and Sparks look up at a sky full of stars, the Southern Cross lying on its side above the trees on the far bank, its top star pointing left, with the two bright Pointers below it and to the right. Dotted guide lines are drawn on the sky like a diagram in a scout handbook: one along the long arm of the Cross, one straight out from the middle of the Pointers, meeting high up at a small ring, then a dotted line from the ring straight down to the horizon. The three scouts stand at the bottom edge of the picture, seen from behind; Felix points up at the ring. Low in the west, one very bright light. Night palette.
 
-**8B (3:4).** The muddy southern tip of the island at night. Felix stands waist-deep in reeds, triumphantly hauling the yellow kayak free by its rope. Bianca and Sparks cheer from the bank. The Southern Cross hangs above them. Night palette.
+**8B (3:4).** The muddy southern tip of the island at night. Felix stands waist-deep in reeds, triumphantly hauling the yellow kayak free by its rope. Bianca and Sparks cheer from the bank. The Southern Cross lies on its side in the sky above them. Night palette.
 
 **E14: Stranded (spot, 1:1).** Felix, Bianca and Sparks on the jetty at night, caught in the blinding searchlight of a water police boat. Felix has his face in his hands. Night palette.
 
@@ -4477,9 +4477,9 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **E21: Map Mix-Up (spot, 1:1).** The four scouts standing in a dug-up garden bed in the middle of a busy supermarket car park, holding a shovel, while a security guard on a segway glides toward them.
 
-**11A (3:4).** The patrol sitting at an outdoor table outside the Codfather in the morning sun, with one scoop of chips between four. The owner leans on the doorframe, tea towel over his shoulder, pointing his tongs down the street toward the milk bar.
+**11A (3:4).** The patrol sitting at an outdoor table outside the Codfather in the morning sun, with one scoop of chips between four. The owner leans on the doorframe, tea towel over his shoulder, pointing his tongs down the street toward the milk bar. The Codfather's owner is a big man with tattooed forearms, short grey hair and a stained apron.
 
-**E22: Chip Off the Old Block (spot, 1:1).** The four scouts slumped at an outdoor table outside the Codfather, surrounded by empty chip papers, as the sun sets. The owner wipes the next table, shaking his head.
+**E22: Chip Off the Old Block (spot, 1:1).** The four scouts slumped at an outdoor table outside the Codfather, surrounded by empty chip papers, as the sun sets. The owner wipes the next table, shaking his head. The Codfather's owner is a big man with tattooed forearms, short grey hair and a stained apron.
 
 **12 (3:4).** Felix on the footpath, looking along one shopping street at three possible doors: the grand old library with its columns, a cluttered op shop with a swan lamp in the window, and Trish's Milk Bar on the corner, its faded icy pole flag flapping.
 
@@ -4553,7 +4553,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **E38: Wrong Number (spot, 1:1).** Hamish on the phone in the scout hall, looking delighted, while a groomed poodle in a bow appears in a thought bubble. Bianca has her head in her hands.
 
-**23 (3:4).** The four scouts outside the scout hall holding the framed photo, looking down the street at three choices: the milk bar on the corner, the blue boathouse down by the river, and Sparks's phone showing the scout group's social media page.
+**23 (3:4).** The four scouts outside the scout hall, a weatherboard building with a sign that reads "1st Riverside Scout Hall", holding the framed photo, looking down the street at three choices: the milk bar on the corner, the blue boathouse down by the river, and Sparks's phone showing the scout group's social media page.
 
 **E39: Knot Again (spot, 1:1).** Col on his jetty holding up a rope tied in an elaborate knot while the four scouts sit cross-legged in front of him, each holding their own tangled rope, looking defeated. The framed photo leans forgotten against a kayak.
 
@@ -4649,7 +4649,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **E59: Bush Bash (spot, 1:1).** Felix, Sparks and Hamish completely tangled in a blackberry bramble, arms in the air, clothes hooked on thorns, while a park ranger and Col carefully cut them free. The ranger holds the brass tube.
 
-**38, page 1 (3:4).** The grown-ups arriving at a run through the island trees: Bernie in front, Polly with a trowel in her belt, wiry Gus in a green scarf, and Col folding his arms beside the speedboat. Felix lowers his wrist from his smartwatch.
+**38, page 1 (3:4).** The grown-ups arriving at a run through the island trees: Bernie in front, Polly with a trowel in her belt, wiry Gus in a green scarf, and Col pulling up at the beach in his little tinny, arms folded, beside the white speedboat. Felix lowers his wrist from his smartwatch.
 
 **38, page 2 (3:4).** The island beach. The Baron stands by his speedboat, holding out a glossy brochure showing a gleaming new scout hall with a swimming pool. Facing him, in a line: the Platypus Patrol, Jaz and Dimitri, with Felix holding the brass tube. Behind them, arriving out of the trees: Bernie, Polly, Gus and Col, looking very unimpressed.
 
