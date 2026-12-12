@@ -238,7 +238,7 @@ function render(id){
   });
   if (inList) h += '</ul>';
   if (id === 'intro'){
-    h += `<div class="choices"><button class="choice" data-to="1"><span>Begin the story</span><span class="to">Turn to 1</span></button></div>`;
+    h += `<div class="choices"><button class="choice" data-to="1"><span>Begin the story</span><span class="to" aria-label="Turn to 1">→</span></button></div>`;
   } else if (s.choices.length){
     const one = s.choices.length === 1;
     const pageTurn = one && c0(s).text === 'Turn the page';
