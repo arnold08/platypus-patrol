@@ -309,7 +309,7 @@ Felix's brain finally arrived. Wrong place. Right idea.
 
 ### E2: Deep End
 
-*\[Spot illustration: Felix waist-deep in the pool, surrounded by toddlers in floaties, holding a foam noodle, looking betrayed.\]*
+*\[Spot illustration: The shallow end of an outdoor public pool on a bright, hot afternoon, with clear blue water. Felix, a normal-sized 12-year-old boy, stands waist-deep in the water, holding a foam noodle and looking betrayed. Around him are a few toddlers in floaties, about three years old, each one coming up only to Felix's waist, bobbing in the water. Show the whole scene from a little further back, so Felix looks like a normal boy beside small children, not a giant. Blue daytime sky, not sunset.\]*
 
 It wasn't a few minutes.
 
@@ -4383,7 +4383,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **2A (3:4).** A packed outdoor pool. A swimming instructor with a white zinc stripe on her nose points straight at Felix and pushes a foam noodle into his hands. Toddlers in floaties stare from the shallow end. By the kiosk, a faded sign with an arrow: "ICY POLES: ASK TRISH!"
 
-**E2: Deep End (spot, 1:1).** Felix waist-deep in the pool, surrounded by toddlers in floaties, holding a foam noodle, looking betrayed.
+**E2: Deep End (spot, 1:1).** The shallow end of an outdoor public pool on a bright, hot afternoon, with clear blue water. Felix, a normal-sized 12-year-old boy, stands waist-deep in the water, holding a foam noodle and looking betrayed. Around him are a few toddlers in floaties, about three years old, each one coming up only to Felix's waist, bobbing in the water. Show the whole scene from a little further back, so Felix looks like a normal boy beside small children, not a giant. Blue daytime sky, not sunset.
 
 **E2B: The Quick Dip (spot, 1:1).** Felix floating blissfully on his back in an outdoor public swimming pool, in full scout uniform, eyes closed. Clear blue pool water with lane ropes, white pool edges and a lifeguard chair in the corner, a gum tree beyond the fence, and the evening sky above turning orange. A pool, not a river.
 
