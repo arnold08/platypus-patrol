@@ -1139,7 +1139,7 @@ The light was almost gone.
 
 ### 8A
 
-*\[Illustration: night on the island jetty. Felix, Bianca and Sparks look up at a sky full of stars, the Southern Cross hanging low and upside down over the trees on the far bank, the two bright Pointers to its right. Dotted guide lines are drawn on the sky like a diagram in a scout handbook: one along the long arm of the Cross, one straight out from the middle of the Pointers, meeting high up at a small ring, then a dotted line from the ring straight down to the horizon. The three scouts stand at the bottom edge of the picture, seen from behind; Felix points up at the ring. Low in the west, one very bright light.\]*
+*\[Illustration: night on the island jetty. Felix, Bianca and Sparks look up at a sky full of stars, the Southern Cross lying on its side above the trees on the far bank, its top star pointing left, with the two bright Pointers below it and to the right. Dotted guide lines are drawn on the sky like a diagram in a scout handbook: one along the long arm of the Cross, one straight out from the middle of the Pointers, meeting high up at a small ring, then a dotted line from the ring straight down to the horizon. The three scouts stand at the bottom edge of the picture, seen from behind; Felix points up at the ring. Low in the west, one very bright light.\]*
 
 "The kayak can wait," said Felix. "This is the important part."
 
@@ -1171,9 +1171,9 @@ But overhead, the sky had gone deep blue, and the stars were coming out.
 
 "The Southern Cross," said Bianca, pointing. "We did this at camp. I *know* we did this."
 
-There it was, low over the trees on the far side of the river, tipped upside down. Four bright stars in a kite shape, and a fainter fifth tucked to one side. Beside it, two very bright stars, close together: the Pointers.
+There it was, above the trees on the far side of the river, lying on its side. Four bright stars in a kite shape, and a fainter fifth tucked to one side. Beside it, two very bright stars, close together: the Pointers.
 
-"Right," said Sparks. "The Cross is upside down. So it's pointing the wrong way. We flip it, and walk the opposite way."
+"Right," said Sparks. "The Cross *points* somewhere. You walk the way the top's pointing."
 
 "No," said Bianca. "You go toward the brightest star. That one's always south. Isn't it?"
 
@@ -1187,7 +1187,7 @@ Low in the west, one very bright light was shining.
 
 *If Felix finds where the line from the Cross meets the line from the Pointers, and drops straight down, turn to* **8B**.
 
-*If they follow Sparks, flip the Cross and walk the opposite way, turn to* **E16**.
+*If they follow Sparks and walk the way the top of the Cross points, turn to* **E16**.
 
 *If they follow Bianca toward the brightest star in the sky, turn to* **E17**.
 
@@ -1291,7 +1291,7 @@ They kept the lunchbox. It's on a shelf at the scout hall now, labelled **THE OT
 
 *\[Spot illustration: Felix, Bianca and Sparks fleeing through reeds at night, chased by two huge, furious black swans with wings spread.\]*
 
-"Upside-down Cross, so we flip it," said Sparks. "Which means we go that way."
+"Top of the Cross points that way," said Sparks. "So we go that way."
 
 Ten minutes later, they came out at the tip of the island.
 
@@ -1299,7 +1299,7 @@ Water. Reeds.
 
 No kayak.
 
-"This is the wrong end," said Bianca. "We went *north*. You were pointing the *other way*."
+"This is the wrong end," said Bianca. "We went *east*. You were pointing the *other way*."
 
 "Well, who *designed* the stars like that?" said Sparks.
 
@@ -4441,7 +4441,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **8A, page 1 (3:4).** On the dark jetty only the red kayak is left. Felix, Bianca and Sparks stare at the empty water where the yellow kayak was, round the bend and out of sight. Night palette.
 
-**8A, page 2 (3:4).** Night on the island jetty. Felix, Bianca and Sparks look up at a sky full of stars, the Southern Cross hanging low and upside down over the trees on the far bank, the two bright Pointers to its right. Dotted guide lines are drawn on the sky like a diagram in a scout handbook: one along the long arm of the Cross, one straight out from the middle of the Pointers, meeting high up at a small ring, then a dotted line from the ring straight down to the horizon. The three scouts stand at the bottom edge of the picture, seen from behind; Felix points up at the ring. Low in the west, one very bright light. Night palette.
+**8A, page 2 (3:4).** Night on the island jetty. Felix, Bianca and Sparks look up at a sky full of stars, the Southern Cross lying on its side above the trees on the far bank, its top star pointing left, with the two bright Pointers below it and to the right. Dotted guide lines are drawn on the sky like a diagram in a scout handbook: one along the long arm of the Cross, one straight out from the middle of the Pointers, meeting high up at a small ring, then a dotted line from the ring straight down to the horizon. The three scouts stand at the bottom edge of the picture, seen from behind; Felix points up at the ring. Low in the west, one very bright light. Night palette.
 
 **8B (3:4).** The muddy southern tip of the island at night. Felix stands waist-deep in reeds, triumphantly hauling the yellow kayak free by its rope. Bianca and Sparks cheer from the bank. The Southern Cross hangs above them. Night palette.
 
