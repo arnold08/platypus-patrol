@@ -833,7 +833,7 @@ Col let him keep it.
 
 ### 6
 
-*\[Illustration: the brown river in golden evening light. Felix and Sparks in a red double kayak; Sparks, in front, points confidently upstream with her paddle. Felix, behind, holds a laminated map. A gum leaf drifts by. In the distance, a rowing eight heads their way.\]*
+*\[Illustration: A wide river in golden evening light. The river water is a deep green-blue, darker in the shade and reflecting the sky, like the river on the cover; not muddy brown. Felix and Sparks in a red double kayak; Sparks, in front, points confidently upstream with her paddle. Felix, behind, holds a laminated map. A gum leaf drifts by. In the distance, a rowing eight heads their way.\]*
 
 Hamish stayed behind.
 
