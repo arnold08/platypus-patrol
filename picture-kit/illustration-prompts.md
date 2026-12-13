@@ -122,13 +122,13 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **7, page 2 (3:4).** Dusk on a dark, overgrown island. Felix and Sparks stand where a narrow track splits three ways into the trees. Red, blue and yellow tape flutter from branches. Felix holds a soggy, half-torn page. In the branches above, two shining eyes. Night palette.
 
-**E12: Engaged (spot, 1:1).** A tiny wooden bush toilet with a crescent moon on the door, shut tight, in a dark clearing. Sparks outside with her phone torch, trying very hard not to laugh. Night palette.
+**E12: Engaged (spot, 1:1).** A tiny wooden bush toilet with a crescent moon on the door, shut tight, in a dark clearing. Sparks outside with her torch, trying very hard not to laugh. Night palette.
 
 **E13: Possum Party (spot, 1:1).** Felix knee-deep in snack wrappers, holding a torch, as a dozen possums with glowing eyes swarm over him. One sits on his head eating a chocolate biscuit. Night palette.
 
-**8, page 1 (3:4).** Felix and Sparks pushing along a narrow track through a tunnel of wattle and blackberry, following strips of red tape, lit by Sparks's phone torch. Something with a long tail scurries across the path. Ahead, the trees open into a clearing. Night palette.
+**8, page 1 (3:4).** Felix and Sparks pushing along a narrow track through a tunnel of wattle and blackberry, following strips of red tape, lit by the beam of Sparks's scout torch (a proper hand-held torch, not a phone). Something with a long tail scurries across the path. Ahead, the trees open into a clearing. Night palette.
 
-**8, page 2 (3:4).** A clearing in dark trees, lit by a phone torch. Bianca kneels beside a muddy, empty hole, holding a rusty metal plate with a platypus emblem and worn letters. Through a gap in the trees behind her, the yellow kayak drifts away from the jetty, rope trailing. Night palette.
+**8, page 2 (3:4).** A clearing in dark trees, lit by a hand-held torch. Bianca kneels beside a muddy, empty hole, holding a rusty metal plate with a platypus emblem and worn letters. Through a gap in the trees behind her, the yellow kayak drifts away from the jetty, rope trailing. Night palette.
 
 **8A, page 1 (3:4).** On the dark jetty only the red kayak is left. Felix, Bianca and Sparks stare at the empty water where the yellow kayak was, round the bend and out of sight. Night palette.
 
@@ -156,7 +156,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **10, page 1 (3:4).** Night-time, dark sky with stars, the shop windows lit up warm from inside. Under the Codfather's flickering red sign, an old man with bushy white eyebrows turns in his seat, a parcel of chips in one hand, smiling as if he expected them. His white eyebrows are big and bushy. Four muddy scouts in life jackets stand breathless in front of him. On his faded navy sleeve, half in shadow, the platypus badge. The Codfather must look the same everywhere in the book: a small, old single-storey red-brick fish and chip shop beside the river path, right next to the tram stop, with a big front window and a faded red sign with cream letters reading "THE CODFATHER" (it glows at night). A few outdoor tables out the front. Never weatherboard, never a white sign.
 
-**10, page 2 (3:4).** The scout hall at night under a single floodlight. The flagpole leans slightly to the left. Bianca holds a torch, Hamish and Sparks hold shovels, and Bernie points at the base of the flagpole while Felix digs. The hall must match its look everywhere in the book: the 1st Riverside Scout Hall is a squat single-storey weatherboard hall painted pale cream, with a grey corrugated-iron roof, green double front doors up two wooden steps, and a painted wooden sign above the doors reading "1st Riverside Scout Hall" (never any other wording, never brick). On the front lawn beside the doors stands a tall white flagpole that leans slightly to the left. Gum trees around it.
+**10, page 2 (3:4).** The scout hall at night under a single floodlight. The flagpole stands on the front lawn just a few steps from the hall's green double doors, close to the hall, with the "1st Riverside Scout Hall" sign visible above the doors. The flagpole leans slightly to the left. Bianca holds a torch, Hamish and Sparks hold shovels, and Bernie points at the base of the flagpole while Felix digs. The hall must match its look everywhere in the book: the 1st Riverside Scout Hall is a squat single-storey weatherboard hall painted pale cream, with a grey corrugated-iron roof, green double front doors up two wooden steps, and a painted wooden sign above the doors reading "1st Riverside Scout Hall" (never any other wording, never brick). On the front lawn beside the doors stands a tall white flagpole that leans slightly to the left. Gum trees around it.
 
 **10, page 3 (3:4).** The patrol on the steps of the 1st Riverside scout hall, crowded round the open biscuit tin by torchlight. Bianca holds up a small recipe card, frozen in disbelief. Hamish is starting to laugh. In the tin: a woggle, a badge, a squashed muesli bar and a faded, empty mac and cheese packet. Behind them, the gate is swinging gently. The hall must match its look everywhere in the book: the 1st Riverside Scout Hall is a squat single-storey weatherboard hall painted pale cream, with a grey corrugated-iron roof, green double front doors up two wooden steps, and a painted wooden sign above the doors reading "1st Riverside Scout Hall" (never any other wording, never brick). On the front lawn beside the doors stands a tall white flagpole that leans slightly to the left. Gum trees around it.
 
@@ -234,11 +234,11 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **21 (3:4).** Inside the scout hall. Soggy, mouldy cardboard boxes sit on the floor. A faint brown flood stain runs round the walls at knee height. Above the stain: the honour board on the left wall, a dusty glass trophy cabinet high on the back wall, and a wobbly ladder up to the roof space above the stage. The trophy cabinet holds only old cups and small trophies: no platypus.
 
-**E36: Showstopper (spot, 1:1).** Felix's legs dangling through a hole in the ceiling above the stage, plaster dust raining down on a group of startled Joeys in sequinned costumes mid-rehearsal.
+**E36: Showstopper (spot, 1:1).** Felix's legs dangling through a hole in the ceiling above the stage, plaster dust raining down on a group of startled Joeys in sequinned costumes mid-rehearsal. Only Felix's legs are in the picture: everyone on the stage is a small Joey (six or seven years old) in costume, and no other scouts appear.
 
 **21A (3:4).** Felix on a chair beneath the tall honour board, a long wooden panel with gold-painted names. His finger is on the line "1976 — D. Marsh". Bianca steadies the chair. A small brass plaque under the board says "For our champions, see the trophy cabinet".
 
-**E37: Board Meeting (spot, 1:1).** The enormous honour board lying flat on the scout hall floor, gold names facing the ceiling, with Felix and Hamish pinned underneath it, only their arms and legs sticking out. Bianca stands over them holding a laminated incident report form.
+**E37: Board Meeting (spot, 1:1).** The long, heavy honour board (a wooden panel about as long as a kid is tall) lying flat on the scout hall floor, gold names facing the ceiling, with Felix and Hamish pinned underneath it, only their arms and legs sticking out. Bianca stands over them holding a laminated incident report form.
 
 **22 (3:4).** An old black-and-white photo in a dusty frame. Five kids grin in front of a camp stove, holding a trophy. A tall girl with a camera round her neck. A curly-haired boy waving a wooden spoon like a sword. A boy in a chef's hat holding the trophy. A boy with already-enormous eyebrows in a brand-new navy jacket. And at the edge, half hidden, a small girl with a map and a pencil in her LEFT hand, grinning with a gap between her front teeth.
 
@@ -328,7 +328,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **36 (3:4).** Close-up of the 1965 stone. On its top, worn and mossy, is a shallow hollow exactly the shape of the platypus's flat base. Felix is lowering the plaster platypus into it with both hands. Bianca, Sparks, Hamish, Jaz and Dimitri crowd in, faces lit with excitement.
 
-**E57: Hole Lot of Trouble (spot, 1:1).** A park ranger in a wide-brimmed hat standing over a deep hole next to the 1965 stone, which has tipped sideways into it. The patrol stands in a guilty line holding a spade. The plaster platypus lies in the dirt.
+**E57: Hole Lot of Trouble (spot, 1:1).** A park ranger in a wide-brimmed hat standing over a deep hole next to the 1965 stone, which has tipped sideways into it. The 1965 stone is a squat, square, mossy block of sandstone about knee height with 1965 carved on its front, not a rounded headstone. The plaster platypus is painted gold. The patrol stands in a guilty line holding a spade. The plaster platypus lies in the dirt.
 
 **37, page 1 (3:4).** A square stone panel on the front of the 1965 stone has swung open like a little door. Felix is drawing out a long brass tube sealed with old red wax, stamped with a platypus. Behind the patrol, through the trees, a sleek white speedboat is pulling up on the island's little beach. An old man in a white jacket and dark glasses is stepping off it, with a younger man in hi-vis carrying a surveyor's tripod.
 
@@ -346,7 +346,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **E60: The Deal (spot, 1:1).** A tiny shipping container with "SCOUT HALL" painted on it, sitting in a car park. Outside it, a small inflatable paddling pool. The Platypus Patrol sits in the paddling pool, unamused. Far behind them, across the river, the island is covered in shiny apartment towers.
 
-**39, page 1 (3:4).** A packed council chamber. In the public seats, a sea of scout scarves: the Platypus Patrol, 3rd Footscray, Joeys in their blue, Trish, Kat with her camera, Stevo with flour on his sleeves, Bernie, Polly and Gus. At a table at the front, the Baron sits beside a lawyer in a sharp suit. Felix stands at the microphone, holding Kat's 1965 photo in one hand and the deed in the other.
+**39, page 1 (3:4).** A packed council chamber. In the public seats, a sea of scout scarves: the Platypus Patrol, 3rd Footscray, Joeys in their blue, Trish, Kat with her camera, Stevo with flour on his sleeves, Bernie, Polly and Gus. Each person appears only once: one Felix (at the microphone), one Bianca, one Sparks, and Hamish (brown skin, round face, shaggy black hair, blue scarf) sitting with the Platypus Patrol. At a table at the front, the Baron sits beside a lawyer in a sharp suit. Felix stands at the microphone, holding Kat's 1965 photo in one hand and the deed in the other.
 
 **39, page 2 (3:4).** Felix at the council microphone, legs wobbly, staring hard at the 1965 photo in his hand, where the scowling man in the background is half in shadow. In the public seats behind him, Sparks is mouthing something urgently.
 

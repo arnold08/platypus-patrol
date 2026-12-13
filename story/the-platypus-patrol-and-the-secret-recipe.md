@@ -977,7 +977,7 @@ The track led off the jetty into the trees. Twenty steps in, it split three ways
 
 All three paths disappeared into darkness.
 
-Sparks switched on her phone torch. "Okay. Which one leads to Bianca?"
+Sparks switched on her torch. "Okay. Which one leads to Bianca?"
 
 From somewhere deep in the trees came a voice. Faint, but clear.
 
@@ -995,7 +995,7 @@ Above them, in the branches, a pair of shining eyes blinked.
 
 ### E12: Engaged
 
-*\[Spot illustration: a tiny wooden bush toilet with a crescent moon on the door, shut tight, in a dark clearing. Sparks outside with her phone torch, trying very hard not to laugh.\]*
+*\[Spot illustration: a tiny wooden bush toilet with a crescent moon on the door, shut tight, in a dark clearing. Sparks outside with her torch, trying very hard not to laugh.\]*
 
 "Blue," said Felix. "Blue sounds calm. Sensible. Very Bianca."
 
@@ -1065,7 +1065,7 @@ Bianca found them by following the screaming.
 
 ### 8
 
-*\[Illustration: a clearing in dark trees, lit by a phone torch. Bianca kneels beside a muddy, empty hole, holding a rusty metal plate with a platypus emblem and worn letters. Through a gap in the trees behind her, the yellow kayak drifts away from the jetty, rope trailing.\]*
+*\[Illustration: a clearing in dark trees, lit by a torch. Bianca kneels beside a muddy, empty hole, holding a rusty metal plate with a platypus emblem and worn letters. Through a gap in the trees behind her, the yellow kayak drifts away from the jetty, rope trailing.\]*
 
 The red tape led them through a tunnel of wattle and blackberry that scratched at their arms like it wanted them to go home.
 
@@ -2671,7 +2671,7 @@ Then Felix noticed something else. The honour board was hanging slightly crooked
 
 ### E37: Board Meeting
 
-*\[Spot illustration: the enormous honour board lying flat on the scout hall floor, gold names facing the ceiling, with Felix and Hamish pinned underneath it, only their arms and legs sticking out. Bianca stands over them holding a laminated incident report form.\]*
+*\[Spot illustration: the long, heavy honour board lying flat on the scout hall floor, gold names facing the ceiling, with Felix and Hamish pinned underneath it, only their arms and legs sticking out. Bianca stands over them holding a laminated incident report form.\]*
 
 The honour board was much heavier than it looked.
 
