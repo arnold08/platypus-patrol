@@ -1167,7 +1167,7 @@ There it was, above the trees on the far side of the river, lying on its side. F
 
 "Right," said Sparks. "The Cross *points* somewhere. You walk the way the top's pointing."
 
-"No," said Bianca. "You go toward the brightest star. That one's always south. Isn't it?"
+"No," said Bianca. "You go toward the brightest star. That one's always south." She said it the way she said everything, which was very confidently.
 
 Felix stared at the Cross. He tried to remember the night their leader had taken them out on the oval with a torch and a lot of patience.
 
@@ -1519,7 +1519,7 @@ Bianca stared at the sleeve. Then at the rusty plate in her hands. Then back at 
 
 "Course you are."
 
-"Mr Walsh." Bianca used her most patrol-leader voice. "Where is the time capsule? We need the recipe. The cook-off is coming up, and we haven't won in…" She looked at the sleeve again, and did the maths. "Fifty years."
+"Mr Walsh." Bianca used her most patrol-leader voice. "Where is the time capsule? We need the recipe. The cook-off is coming up, and we haven't won in…" She squinted at the faded stitching on the sleeve. "About fifty years. Probably."
 
 Bernie went quiet. He looked down at his chips.
 
@@ -1533,7 +1533,7 @@ Bernie went quiet. He looked down at his chips.
 
 *\[Illustration: the scout hall at night under a single floodlight. The flagpole leans slightly to the left. Bianca holds a torch, Hamish and Sparks hold shovels, and Bernie points at the base of the flagpole while Felix digs.\]*
 
-By the time they reached the scout hall, it was properly dark. Bianca had texted every parent in the patrol. Bianca's dad was on his way.
+By the time they reached the scout hall, it was properly dark. Bianca had texted every parent in the patrol. Bianca's dad was on his way, with a tray of Nonna's lasagne on the back seat, because Nonna did not believe in anyone going home hungry.
 
 Bernie walked straight past the padlocked doors and stopped at the flagpole. The one that had always leaned slightly to the left.
 
@@ -1983,7 +1983,7 @@ Map 44 would be somewhere different in each one. Pick the wrong year, and they'd
 
 "Oldest is best," said Hamish, grabbing the 1971. "It's the most *old*."
 
-"We need the one from the year they buried the capsule," said Bianca. "And we don't know the year. Bernie had it on his sleeve, and *someone* didn't look properly."
+"We need the one from the year they buried the capsule," said Bianca. "And we don't know the year. Bernie had it on his sleeve, and *someone* didn't look properly." (She meant Felix. She had also not looked properly.)
 
 Everyone looked at Felix.
 
