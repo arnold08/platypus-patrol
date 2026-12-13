@@ -146,11 +146,11 @@ And four blocks ahead was the scout hall, and its mysterious door.
 
 His throat was begging for that slushie.
 
+*If Felix crosses the road for the free slushie, turn to* **E20**.
+
 *If Felix ducks into Trish's Milk Bar for an icy pole, turn to* **3**.
 
 *If Felix heads to the scout hall to read the clue on the door, turn to* **2**.
-
-*If Felix crosses the road for the free slushie, turn to* **E20**.
 
 ### E20: Slushie Situation
 
@@ -243,11 +243,11 @@ And **home**. Which had air conditioning, a couch, and leftover pizza in the fri
 
 The cicadas screamed. A dog barked somewhere. The pizza called to him.
 
-*If Felix heads to Trish's Milk Bar, turn to* **3**.
-
 *If Felix heads to the Fishburn Outdoor Pool, turn to* **2A**.
 
 *If Felix decides this is all too hard and goes home, turn to* **E3**.
+
+*If Felix heads to Trish's Milk Bar, turn to* **3**.
 
 ### 2A
 
@@ -293,11 +293,11 @@ Felix's brain finally arrived. Wrong place. Right idea.
 
 "HELLO HELPER," said eleven toddlers.
 
+*If Felix decides he's so hot he might as well have a quick dip first, turn to* **E2B**.
+
 *If Felix politely explains the mix-up and slips out the side gate toward Trish's, turn to* **3**.
 
 *If Felix thinks it would be rude to say no and helps "just for a few minutes", turn to* **E2**.
-
-*If Felix decides he's so hot he might as well have a quick dip first, turn to* **E2B**.
 
 ### E2: Deep End
 
@@ -427,9 +427,9 @@ Hamish was bouncing on his toes. "Come on, come on, come ON!"
 
 *If Felix decides it's the blue boathouse at the boat hire, turn to* **4**.
 
-*If Felix decides it's Riverhouse Gardens, turn to* **E4**.
-
 *If Felix searches the craft jar for a fifth stick, turn to* **3A**.
+
+*If Felix decides it's Riverhouse Gardens, turn to* **E4**.
 
 ### E4: Bingo Night
 
@@ -491,9 +491,9 @@ It clicked so loudly Felix almost heard it.
 
 But Hamish was already eyeing the jar. "Wait. What if there IS a fifth word and it changes EVERYTHING? We should check. To be safe. The whole jar."
 
-*If Felix thanks Trish, grabs Hamish and heads for the boathouse, turn to* **4**.
-
 *If Felix agrees to check the whole jar, to be safe, turn to* **E5**.
+
+*If Felix thanks Trish, grabs Hamish and heads for the boathouse, turn to* **4**.
 
 ### E5: Three Hundred Sticks
 
@@ -557,11 +557,11 @@ And beside the milk bar, a narrow lane ran between backyard fences. Someone was 
 
 "Come ON, Felix," said Hamish. "Which way?"
 
-*If Felix takes Hamish's scooter along the river trail, with Hamish running behind, turn to* **5**.
+*If Felix tries the back-lane shortcut over the fences, turn to* **E7**.
 
 *If Felix waits for the tram, turn to* **E6**.
 
-*If Felix tries the back-lane shortcut over the fences, turn to* **E7**.
+*If Felix takes Hamish's scooter along the river trail, with Hamish running behind, turn to* **5**.
 
 ### E6: Wrong Tram
 
@@ -669,11 +669,11 @@ And option three: a gigantic lump of every knot he'd ever learned, all at once. 
 
 "Hurry UP," said Sparks.
 
+*If Felix ties the biggest, most enormous knot he possibly can, turn to* **5A**.
+
 *If Felix ties the "rabbit and the tree" knot, turn to* **6**.
 
 *If Felix goes with his shoelace knot, turn to* **E8**.
-
-*If Felix ties the biggest, most enormous knot he possibly can, turn to* **5A**.
 
 ### E8: Adrift
 
@@ -737,11 +737,11 @@ Col was already heading inside. "I've got a bread knife somewhere, if you want t
 
 Sparks grabbed the rope with both hands. "OR we ALL pull at once! On three! Hamish, get on the end!"
 
-*If Felix calmly finds the last loop he tied and works backward, turn to* **5B**.
-
 *If everyone grabs the rope and pulls as hard as they can, turn to* **E9**.
 
 *If Felix borrows Col's bread knife and cuts it off, turn to* **E9B**.
+
+*If Felix calmly finds the last loop he tied and works backward, turn to* **5B**.
 
 ### 5B
 
@@ -987,11 +987,11 @@ It echoed off every tree at once. It could have come from anywhere.
 
 Above them, in the branches, a pair of shining eyes blinked.
 
-*If Felix follows the red tape, turn to* **8**.
-
 *If Felix follows the blue tape, turn to* **E12**.
 
 *If Felix follows the yellow tape, turn to* **E13**.
+
+*If Felix follows the red tape, turn to* **8**.
 
 ### E12: Engaged
 
@@ -1123,9 +1123,9 @@ The light was almost gone.
 
 "Felix," said Sparks. "*Felix.* What do we do?"
 
-*If Felix runs back to the red kayak to chase down the yellow one before it disappears, turn to* **9**.
-
 *If Felix stays to study the plate (the riddle matters most, and the kayak can wait), turn to* **8A**.
+
+*If Felix runs back to the red kayak to chase down the yellow one before it disappears, turn to* **9**.
 
 *If Bianca insists the capsule is just buried deeper, and they all keep digging, turn to* **E15**.
 
@@ -1177,13 +1177,13 @@ Low in the west, one very bright light was shining.
 
 "Or," said Bianca, holding up her phone, "I just call my dad."
 
-*If Felix finds where the line from the Cross meets the line from the Pointers, and drops straight down, turn to* **8B**.
+*If they follow Bianca toward the brightest star in the sky, turn to* **E17**.
 
 *If they follow Sparks and walk the way the top of the Cross points, turn to* **E16**.
 
-*If they follow Bianca toward the brightest star in the sky, turn to* **E17**.
-
 *If they decide to call Bianca's dad, turn to* **E14**.
+
+*If Felix finds where the line from the Cross meets the line from the Pointers, and drops straight down, turn to* **8B**.
 
 ### 8B
 
@@ -1429,9 +1429,9 @@ A face…
 
 *If Felix describes an old man with bushy white eyebrows, in a navy jacket far too warm for the weather, turn to* **10**.
 
-*If Felix describes an old man with a long grey beard, turn to* **E18**.
-
 *If Felix describes an old man with a walking stick and a hat, turn to* **E19**.
+
+*If Felix describes an old man with a long grey beard, turn to* **E18**.
 
 ### E18: Wrong Beard
 
@@ -1707,11 +1707,11 @@ Hamish put up his hand. "OR we just go and ask Bernie. He eats at the Codfather.
 
 "He might be hungry today."
 
-*If Felix says they need to track down an old Melway from the 1970s, turn to* **12**.
-
 *If Felix says Hamish's nan's modern Melway will do, turn to* **E21**.
 
 *If Felix agrees to wait at the Codfather in case Bernie turns up, turn to* **11A**.
+
+*If Felix says they need to track down an old Melway from the 1970s, turn to* **12**.
 
 ### E21: Map Mix-Up
 
@@ -1767,9 +1767,9 @@ The owner laughed.
 
 Hamish's eyes went to the chips. The chips were still hot. The sun was warm. Bernie might be hungry today. You never knew.
 
-*If Felix stays and keeps waiting for Bernie, turn to* **E22**.
-
 *If Felix takes the owner's tip and heads straight for Trish's back room, turn to* **13**.
+
+*If Felix stays and keeps waiting for Bernie, turn to* **E22**.
 
 ### E22: Chip Off the Old Block
 
@@ -1817,9 +1817,9 @@ Felix thought about the milk bar. It had been on that corner since forever. Tris
 
 And as far as anyone could tell, she had never thrown anything away.
 
-*If Felix heads to Trish's Milk Bar to ask about her back room, turn to* **13**.
-
 *If Felix goes with Bianca to the library's local history room, turn to* **E23**.
+
+*If Felix heads to Trish's Milk Bar to ask about her back room, turn to* **13**.
 
 *If Felix goes with Hamish to the op shop, turn to* **E24**.
 
@@ -2157,9 +2157,9 @@ Then she handed Felix a strip of RED.
 
 "Same system as the island," she said. "Obviously."
 
-*If Felix ties his RED tape where the red gum and the river bend line up exactly like the photo, turn to* **17**.
-
 *If Felix starts from the BLUE tape on Hamish's drinking tap, turn to* **16A**.
+
+*If Felix ties his RED tape where the red gum and the river bend line up exactly like the photo, turn to* **17**.
 
 ### 16A
 
@@ -2190,9 +2190,9 @@ We have been standing at the toilet option this whole time.
 
 At the wall, Hamish was already lifting the shovel.
 
-*If Felix lets Hamish dig anyway, just to check, turn to* **E26**.
-
 *If Felix calls Hamish back and starts again from his RED tape, turn to* **17**.
+
+*If Felix lets Hamish dig anyway, just to check, turn to* **E26**.
 
 ### E26: Burst
 
@@ -2260,9 +2260,9 @@ Felix and Sparks were about the same size. About the size of a thirteen-year-old
 
 Bianca was already lining herself up at the starting spot, though. Shoulders back. Ready to stride.
 
-*If Felix does the thirty paces himself, with normal kid-sized steps, turn to* **18**.
-
 *If Bianca does the thirty paces with her long legs anyway, turn to* **E28**.
+
+*If Felix does the thirty paces himself, with normal kid-sized steps, turn to* **18**.
 
 ### E28: Long Way Down
 
@@ -2334,11 +2334,11 @@ Felix had seen something lean like that before.
 
 He counted the odd stones from his end. The lamp post was leaning over the third one.
 
-*If Felix counts the odd stones starting from his end of the wall, where the thirty paces finished, turn to* **19**.
-
 *If Felix goes with Sparks and the big reddish stone, turn to* **E27**.
 
 *If Felix lets Hamish count from the far end, turn to* **18A**.
+
+*If Felix counts the odd stones starting from his end of the wall, where the thirty paces finished, turn to* **19**.
 
 ### 18A
 
@@ -2366,9 +2366,9 @@ There was also, Felix noticed, a thin line of ants marching out from under Hamis
 
 "I'm PULLING!"
 
-*If Felix lets Hamish pull his stone, turn to* **E31**.
-
 *If Felix calls Hamish back and counts from his own end, under the leaning lamp post, turn to* **19**.
+
+*If Felix lets Hamish pull his stone, turn to* **E31**.
 
 ### E27: Sprung
 
@@ -2615,11 +2615,11 @@ The **trophy cabinet**, a dusty glass case near the ceiling that nobody had open
 
 And the **roof space** above the stage, up a ladder that wobbled even when nobody was on it.
 
-*If Felix checks the trophy cabinet, turn to* **22**.
-
 *If Felix checks the honour board, turn to* **21A**.
 
 *If Felix climbs up into the roof space, turn to* **E36**.
+
+*If Felix checks the trophy cabinet, turn to* **22**.
 
 ### E36: Showstopper
 
@@ -2665,9 +2665,9 @@ Then Felix noticed something else. The honour board was hanging slightly crooked
 
 "Ooh," said Hamish. "What if there's something hidden *behind* it? Like a secret compartment. Let's take it down!"
 
-*If Felix follows the brass plaque to the trophy cabinet, turn to* **22**.
-
 *If Felix helps Hamish lift the honour board off the wall to look behind it, turn to* **E37**.
+
+*If Felix follows the brass plaque to the trophy cabinet, turn to* **22**.
 
 ### E37: Board Meeting
 
@@ -2785,11 +2785,11 @@ For once, Felix thought, Sparks might actually be right. He thought about Trish.
 
 Everyone.
 
+*If Felix lets Hamish post the photo on the scout group page, turn to* **E40**.
+
 *If Felix takes the photo to Trish at the milk bar, turn to* **24**.
 
 *If Felix takes the photo down to Col at the boathouse, turn to* **E39**.
-
-*If Felix lets Hamish post the photo on the scout group page, turn to* **E40**.
 
 ### E39: Knot Again
 
@@ -2869,9 +2869,9 @@ Trish frowned at the photo. Tapped the spoon boy. Tapped the girl with the map.
 
 "I know the faces," she said slowly. "I just can't put the names to them. It's right there…" She tapped her forehead. "Give me a minute. Or an afternoon. Let me get the old school photos out."
 
-*If Felix thanks Trish and heads straight to Kat's framing shop, turn to* **25**.
-
 *If Felix waits while Trish digs out her old school photos, turn to* **E41**.
+
+*If Felix thanks Trish and heads straight to Kat's framing shop, turn to* **25**.
 
 ### E41: Shopkeepers
 
@@ -2957,9 +2957,9 @@ But Kat didn't look angry. She looked curious.
 
 "The treasure," she said slowly. "So that's what this is about."
 
-*If Felix apologises properly, explains about P.T.'s note, and asks where to find Stevo, turn to* **26**.
-
 *If Felix insists the photo could be faked, turn to* **E42**.
+
+*If Felix apologises properly, explains about P.T.'s note, and asks where to find Stevo, turn to* **26**.
 
 ### E42: Framed
 
@@ -3079,9 +3079,9 @@ A small woman in a wide straw hat, kneeling among the tomatoes. Weeding the same
 
 *If Felix says they've already seen Polly, at the community garden in Riverbend Gardens, turn to* **28**.
 
-*If Felix goes to the council offices to ask about her, turn to* **E44**.
-
 *If Felix looks up Polly's old address from 1976, turn to* **E45**.
+
+*If Felix goes to the council offices to ask about her, turn to* **E44**.
 
 ### E44: Form and Function
 
@@ -3151,11 +3151,11 @@ About four words on a yellow piece of newspaper.
 
 *Sorry. I couldn't wait.*
 
-*If Felix walks over gently, and shows her the photo and the note, turn to* **29**.
+*If Felix goes with Hamish and sneaks toward the shed, turn to* **E46**.
 
 *If Felix goes with Sparks and says "You broke the pact!", turn to* **28A**.
 
-*If Felix goes with Hamish and sneaks toward the shed, turn to* **E46**.
+*If Felix walks over gently, and shows her the photo and the note, turn to* **29**.
 
 ### 28A
 
@@ -3179,9 +3179,9 @@ Sparks looked at her feet.
 
 Felix put his hand on the gate.
 
-*If Felix calls through the gate, says sorry, and tells her the truth about what they found, turn to* **29**.
-
 *If Felix argues that they have proof, and she has to give the treasure back, turn to* **E47**.
+
+*If Felix calls through the gate, says sorry, and tells her the truth about what they found, turn to* **29**.
 
 ### E46: Tomato Trouble
 
@@ -3433,9 +3433,9 @@ Everyone looked at Hamish.
 
 "What? It's called *strategy*."
 
-*If Felix votes to meet Footscray at the Codfather with Bernie and Polly, turn to* **32**.
-
 *If Felix votes to go it alone, turn to* **E49**.
+
+*If Felix votes to meet Footscray at the Codfather with Bernie and Polly, turn to* **32**.
 
 *If Felix goes along with Hamish's bath-toy plan, turn to* **E50**.
 
@@ -3597,9 +3597,9 @@ Bianca's hand hovered over the scroll button. "We should keep going," she said. 
 
 Felix thought about the walls of Kat's shop. A photo was worth a lot of scrolling.
 
-*If Felix takes what they've found to Kat, to look for a photo, turn to* **33**.
-
 *If Felix keeps scrolling through the old Gazettes, turn to* **E52**.
+
+*If Felix takes what they've found to Kat, to look for a photo, turn to* **33**.
 
 ### E52: Microfiche Madness
 
@@ -3727,9 +3727,9 @@ There was a gap in the bank. A narrow channel, winding off through tall green re
 
 Jaz, in the green kayak, glanced at the reeds. Then at Felix. She raised one eyebrow, as if to say, *your call*.
 
-*If Felix sticks to Col's route round the bend, turn to* **35**.
-
 *If Felix follows Sparks into the shortcut through the reeds, turn to* **E54**.
+
+*If Felix sticks to Col's route round the bend, turn to* **35**.
 
 ### E54: Reed All About It
 
@@ -3947,11 +3947,11 @@ The grown-ups were still down at the landing, on the other side of the clearing.
 
 "Run," hissed Sparks. "Into the bush. He'll never catch us in those shoes."
 
-*If Felix stays with the group, says "No, thank you," and calls Polly and Bernie on his watch, turn to* **38**.
-
 *If Felix hands the Baron the deed for safekeeping, turn to* **E58**.
 
 *If Felix grabs the deed and runs into the bush, turn to* **37A**.
+
+*If Felix stays with the group, says "No, thank you," and calls Polly and Bernie on his watch, turn to* **38**.
 
 ### E58: Safekeeping
 
@@ -4007,9 +4007,9 @@ The tree was leaning back the way they'd come.
 
 Sparks was pointing the other way, at a thick, dark patch of bush. "Or we keep going. Hide in there. He'll never find us."
 
-*If Felix follows the lean of the red gum, turn to* **38**.
-
 *If Felix goes with Sparks, deeper into the bush, turn to* **E59**.
+
+*If Felix follows the lean of the red gum, turn to* **38**.
 
 ### E59: Bush Bash
 
@@ -4065,9 +4065,9 @@ Polly stepped up beside him.
 
 "I worked for the council for forty years," she said quietly. "I know exactly which office that goes to. And exactly which person reads it."
 
-*If Felix takes the Baron's deal, turn to* **E60**.
-
 *If Felix gives the deed to Polly, turn to* **39**.
+
+*If Felix takes the Baron's deal, turn to* **E60**.
 
 ### E60: The Deal
 
