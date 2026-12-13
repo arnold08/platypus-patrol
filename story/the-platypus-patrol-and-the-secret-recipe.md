@@ -4251,6 +4251,8 @@ Polly turned the card over in her fingers for a long time. Then she put it in he
 >
 > It's a short word. It seems to take some people a very long time to say.
 
+Kat finally found out why he calls himself Baron. He bought the title from an ad in the back of a magazine, in 1988, for forty dollars.
+
 Before everyone went home, they made a new time capsule.
 
 Not buried, this time. (Digging holes on the island is against the rules. Everybody knows that.)
