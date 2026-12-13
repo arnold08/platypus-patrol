@@ -252,7 +252,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **24 (3:4).** Trish behind the milk bar counter, reading glasses pushed up on her head, holding the framed photo close to her face. Her finger rests on the tall girl with the camera. The four scouts lean across the counter, holding their breath.
 
-**E41: Shopkeepers (spot, 1:1).** Felix behind the milk bar counter in an apron that's far too big for him, serving a queue of customers, while Hamish restocks the freezer by eating from it. In the back room doorway, only Trish's legs are visible beneath a collapsed stack of boxes.
+**E41: Shopkeepers (spot, 1:1).** Felix behind the milk bar counter in an apron that's far too big for him, serving a queue of customers, while Hamish restocks the freezer, writing scores on a clipboard. In the back room doorway, only Trish's legs are visible beneath a collapsed stack of boxes.
 
 **25, page 1 (3:4).** A small framing shop crammed with frames of every size, the walls covered in black-and-white photos of the suburb through the decades. Kat, a tall woman with silver hair and reading glasses on a beaded chain, holds the 1976 photo and laughs. The four scouts stand in a row in front of her counter.
 

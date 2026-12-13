@@ -387,7 +387,7 @@ On a milk crate by the freezer, licking a Golden Gaytime very, very slowly, sat 
 
 "Took you long enough," said Trish, without looking up from her crossword. "He's been here twenty minutes. One ice cream. Tapped his watch to pay for it, then made it last the whole time. I've never seen anything like it."
 
-"You have to savour a Gaytime, Trish," said Hamish. "Otherwise what's the point?"
+"You have to savour a Gaytime, Trish," said Hamish. "Otherwise what's the point?" He studied the last bite. "Eight out of ten. A ten has to change your life. Like the gulab jamun at last year's Diwali."
 
 "Fair enough," said Trish, and went back to her crossword.
 
@@ -459,7 +459,7 @@ Felix had to admit it was close.
 
 ### 3A
 
-*\[Illustration: Felix at the counter handing over a crumpled banknote. Hamish tears open an ice cream. Trish raises one eyebrow. Behind her, an old faded photo of the blue boathouse.\]*
+*\[Illustration: Felix at the counter handing over a crumpled banknote. Hamish finishes the last bite of his Gaytime. Trish raises one eyebrow. Behind her, an old faded photo of the blue boathouse.\]*
 
 "Just a quick look," said Felix, and lifted the lid off the jar.
 
@@ -497,7 +497,7 @@ But Hamish was already eyeing the jar. "Wait. What if there IS a fifth word and 
 
 ### E5: Three Hundred Sticks
 
-*\[Spot illustration: Felix flat on his back on the milk bar floor clutching his forehead, surrounded by wrappers. Hamish eats another ice cream. Trish steps over Felix with a crate of milk.\]*
+*\[Spot illustration: Felix flat on his back on the milk bar floor clutching his forehead, surrounded by wrappers. Hamish sorts sticks into careful piles. Trish steps over Felix with a crate of milk.\]*
 
 It wasn't a quick check.
 
@@ -1779,7 +1779,7 @@ They waited at the Codfather.
 
 And waited.
 
-They ordered a scoop of chips, to look like real customers. Then another. Then potato cakes, because Hamish said waiting made him hungry.
+They ordered a scoop of chips, to look like real customers. Then another. Then potato cakes, because Hamish said he needed to review them. (Six out of ten. Too salty.)
 
 Old men came and went. None of them had bushy white eyebrows.
 
@@ -2775,11 +2775,11 @@ The small girl with the map. Half out of the picture, like she'd almost not been
 
 They stood outside the hall with the photo and thought about who'd been around this suburb for fifty years.
 
-"Trish!" said Sparks. "She knows everyone on this street. And she's *ancient*."
-
-"Or Col," said Bianca. "Col knows everyone on the river."
+"Col," said Bianca. "Col knows everyone on the river."
 
 "Or we post it online," said Hamish. "The scout group page. *Does anyone know these kids?* Someone's grandparent will know."
+
+"No. Trish!" said Sparks. "She knows everyone on this street. And she's *ancient*."
 
 For once, Felix thought, Sparks might actually be right. He thought about Trish. The back room. The way her face had changed when Hamish said *treasure hunt*. *Everyone did that hunt*, she'd said.
 
@@ -2875,7 +2875,7 @@ Trish frowned at the photo. Tapped the spoon boy. Tapped the girl with the map.
 
 ### E41: Shopkeepers
 
-*\[Spot illustration: Felix behind the milk bar counter in an apron that's far too big for him, serving a queue of customers, while Hamish restocks the freezer by eating from it. In the back room doorway, only Trish's legs are visible beneath a collapsed stack of boxes.\]*
+*\[Spot illustration: Felix behind the milk bar counter in an apron that's far too big for him, serving a queue of customers, while Hamish restocks the freezer, writing scores on a clipboard. In the back room doorway, only Trish's legs are visible beneath a collapsed stack of boxes.\]*
 
 "It'll only take a minute," said Trish, and disappeared into the back room.
 
@@ -2885,7 +2885,7 @@ She called out, "Mind the counter, love!" and Felix found himself behind the cou
 
 He sold milk. He sold bread. He sold a lottery ticket to a man who said that if he won, he'd give Felix ten per cent. (He did not win.)
 
-Hamish restocked the freezer. Mostly by eating from it.
+Hamish restocked the freezer, and gave every flavour a score out of ten. Nothing got higher than a seven.
 
 At five o'clock, Trish emerged from the back room, covered in dust, holding a single school photo.
 
