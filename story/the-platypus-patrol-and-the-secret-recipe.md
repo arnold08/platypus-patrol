@@ -58,7 +58,7 @@ Fine. Probably.
 
 The tram lurched round a corner, and everybody swayed. An old man holding the strap beside Felix swayed too, and his jacket sleeve brushed Felix's shoulder.
 
-Felix glanced up. Mostly out of irritation.
+Felix glanced up. It was too hot to be bumped.
 
 The man wore a faded navy jacket, far too warm for the weather, with a few old patches sewn on the sleeve. He had bushy white eyebrows and the kind of face that always looks quietly amused about something.
 
@@ -126,7 +126,7 @@ He was on Albert Street, one stop early, with six dollars, a mouth like a sandpi
 
 His watch buzzed. A voice message from Bianca. He held his wrist to his ear.
 
-"*Felix. It's six. You're not here. We are going without you.*" She sounded like she was power-walking. "*The cook-off is coming up. The original Platypus Mac and Cheese recipe is in the old time capsule on the island, so we are getting it TODAY. Hamish's waiting for you with a clue, because he refuses to just TELL people things, and if you're late one more time I swear you are on dishes until you are thirty.*"
+"*Felix. It's six. You're not here. We are going without you.*" She sounded like she was power-walking. "*The cook-off is coming up. The original Platypus Mac and Cheese recipe is in the old time capsule on the island, so we are getting it TODAY. Hamish's waiting for you with a clue, because he refuses to just TELL people things, and if you're not here in ten minutes I swear you are on dishes until you are thirty.*"
 
 Felix pressed the button and talked into his wrist. "Sorry! On my way! Where's Hamish?"
 
@@ -1419,7 +1419,7 @@ Outside, at the tables, sat at least five old men, eating from paper parcels.
 
 Everyone turned to Felix.
 
-Felix closed his eyes. The tram. The heat. The sleeve. Glancing up, annoyed.
+Felix closed his eyes. The tram. The heat. The sleeve. Glancing up, half asleep.
 
 A face…
 
@@ -1545,9 +1545,9 @@ Bianca fetched the shovels from the gear shed. Felix took the first turn.
 
 It was hard, sweaty, blistery work, and somewhere around the fifth shovelful, with nobody really listening, Felix heard himself say:
 
-"I was late today because I couldn't be bothered riding my bike."
+"I was late today because it was way too hot to ride my bike."
 
-Bianca didn't even look up. "I know. I walked past your house. Your bike was in the driveway."
+Bianca didn't even look up. "I know. I nearly caught the tram myself."
 
 "Oh."
 
