@@ -68,9 +68,9 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **E20: Slushie Situation (spot, 1:1).** Felix inside a giant foam slushie-cup costume outside a petrol station, arms sticking out, waving a sign at traffic, while a radio DJ gives a thumbs up.
 
-**2, page 1 (3:4).** The scout hall's green double doors, padlocked, with a note taped on: neat handwriting at the top, messy felt-tip and an ice cream doodle at the bottom. The flagpole beside the hall leans slightly to the left.
+**2, page 1 (3:4).** The scout hall's green double doors, padlocked, with a note taped on: neat handwriting at the top, messy felt-tip and an ice cream doodle at the bottom. The flagpole beside the doors leans slightly to the left. The hall must match its look everywhere in the book: the 1st Riverside Scout Hall is a squat single-storey weatherboard hall painted pale cream, with a grey corrugated-iron roof, green double front doors up two wooden steps, and a painted wooden sign above the doors reading "1st Riverside Scout Hall" (never any other wording, never brick). On the front lawn beside the doors stands a tall white flagpole that leans slightly to the left. Gum trees around it.
 
-**2, page 2 (3:4).** Felix on the footpath outside the scout hall, a squat weatherboard building with a tin roof (not brick), scratching his head, with three thought bubbles above him: a corner milk bar with an ice cream sign, an outdoor pool with a fish on its sign, and his couch with a slice of pizza.
+**2, page 2 (3:4).** Felix on the footpath outside the scout hall, with its leaning flagpole, scratching his head, with three thought bubbles above him: a corner milk bar with an ice cream sign, an outdoor pool with a fish on its sign, and his couch with a slice of pizza. The hall must match its look everywhere in the book: the 1st Riverside Scout Hall is a squat single-storey weatherboard hall painted pale cream, with a grey corrugated-iron roof, green double front doors up two wooden steps, and a painted wooden sign above the doors reading "1st Riverside Scout Hall" (never any other wording, never brick). On the front lawn beside the doors stands a tall white flagpole that leans slightly to the left. Gum trees around it.
 
 **2A (3:4).** A packed outdoor pool. A swimming instructor with a white zinc stripe on her nose points straight at Felix and pushes a foam noodle into his hands. Toddlers in floaties stare from the shallow end. By the kiosk, a faded sign with an arrow: "ICY POLES: ASK TRISH!"
 
@@ -156,9 +156,9 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **10, page 1 (3:4).** Under the Codfather's flickering red sign, an old man with bushy white eyebrows turns in his seat, a parcel of chips in one hand, smiling as if he expected them. Four muddy scouts in life jackets stand breathless in front of him. On his faded navy sleeve, half in shadow, the platypus badge.
 
-**10, page 2 (3:4).** The scout hall at night under a single floodlight. The flagpole leans slightly to the left. Bianca holds a torch, Hamish and Sparks hold shovels, and Bernie points at the base of the flagpole while Felix digs.
+**10, page 2 (3:4).** The scout hall at night under a single floodlight. The flagpole leans slightly to the left. Bianca holds a torch, Hamish and Sparks hold shovels, and Bernie points at the base of the flagpole while Felix digs. The hall must match its look everywhere in the book: the 1st Riverside Scout Hall is a squat single-storey weatherboard hall painted pale cream, with a grey corrugated-iron roof, green double front doors up two wooden steps, and a painted wooden sign above the doors reading "1st Riverside Scout Hall" (never any other wording, never brick). On the front lawn beside the doors stands a tall white flagpole that leans slightly to the left. Gum trees around it.
 
-**10, page 3 (3:4).** The patrol on the steps of the 1st Riverside scout hall (any sign on the hall says "1st Riverside Scouts", never "Platypus Patrol"), crowded round the open biscuit tin by torchlight. Bianca holds up a small recipe card, frozen in disbelief. Hamish is starting to laugh. In the tin: a woggle, a badge, a squashed muesli bar and a faded, empty mac and cheese packet. Behind them, the gate is swinging gently.
+**10, page 3 (3:4).** The patrol on the steps of the 1st Riverside scout hall, crowded round the open biscuit tin by torchlight. Bianca holds up a small recipe card, frozen in disbelief. Hamish is starting to laugh. In the tin: a woggle, a badge, a squashed muesli bar and a faded, empty mac and cheese packet. Behind them, the gate is swinging gently. The hall must match its look everywhere in the book: the 1st Riverside Scout Hall is a squat single-storey weatherboard hall painted pale cream, with a grey corrugated-iron roof, green double front doors up two wooden steps, and a painted wooden sign above the doors reading "1st Riverside Scout Hall" (never any other wording, never brick). On the front lawn beside the doors stands a tall white flagpole that leans slightly to the left. Gum trees around it.
 
 ## Act Two: The Back of the Packet
 
@@ -232,7 +232,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **E35: Thursday (spot, 1:1).** The four scouts slumped around an outdoor table at the Codfather on a grey evening, surrounded by empty chip papers. An empty chair sits at the corner table.
 
-**21 (3:4).** Inside the scout hall. Soggy, mouldy cardboard boxes sit on the floor. A faint brown flood stain runs round the walls at knee height. Above the stain: the honour board on the left wall, a dusty glass trophy cabinet high on the back wall, and a wobbly ladder up to the roof space above the stage.
+**21 (3:4).** Inside the scout hall. Soggy, mouldy cardboard boxes sit on the floor. A faint brown flood stain runs round the walls at knee height. Above the stain: the honour board on the left wall, a dusty glass trophy cabinet high on the back wall, and a wobbly ladder up to the roof space above the stage. The trophy cabinet holds only old cups and small trophies: no platypus.
 
 **E36: Showstopper (spot, 1:1).** Felix's legs dangling through a hole in the ceiling above the stage, plaster dust raining down on a group of startled Joeys in sequinned costumes mid-rehearsal.
 
@@ -244,11 +244,11 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **E38: Wrong Number (spot, 1:1).** Hamish on the phone in the scout hall, looking delighted, while a groomed poodle in a bow appears in a thought bubble. Bianca has her head in her hands.
 
-**23 (3:4).** The four scouts outside the scout hall, a weatherboard building with a sign that reads "1st Riverside Scout Hall", holding the framed photo, looking down the street at three choices: the milk bar on the corner, the blue boathouse down by the river, and Sparks's phone showing the scout group's social media page.
+**23 (3:4).** The four scouts outside the scout hall, holding the framed photo, looking down the street at three choices: the milk bar on the corner, the blue boathouse down by the river, and Sparks's phone showing the scout group's social media page. The hall must match its look everywhere in the book: the 1st Riverside Scout Hall is a squat single-storey weatherboard hall painted pale cream, with a grey corrugated-iron roof, green double front doors up two wooden steps, and a painted wooden sign above the doors reading "1st Riverside Scout Hall" (never any other wording, never brick). On the front lawn beside the doors stands a tall white flagpole that leans slightly to the left. Gum trees around it.
 
 **E39: Knot Again (spot, 1:1).** Col on his jetty holding up a rope tied in an elaborate knot while the four scouts sit cross-legged in front of him, each holding their own tangled rope, looking defeated. The framed photo leans forgotten against a kayak.
 
-**E40: Gone Viral (spot, 1:1).** The scout hall car park packed with dozens of elderly people, all waving and holding up old scout badges and photos, while the four scouts stand on a milk crate looking overwhelmed.
+**E40: Gone Viral (spot, 1:1).** The scout hall car park packed with dozens of elderly people, all waving and holding up old scout badges and photos, while the four scouts stand on a milk crate looking overwhelmed. The hall stands behind them. The hall must match its look everywhere in the book: the 1st Riverside Scout Hall is a squat single-storey weatherboard hall painted pale cream, with a grey corrugated-iron roof, green double front doors up two wooden steps, and a painted wooden sign above the doors reading "1st Riverside Scout Hall" (never any other wording, never brick). On the front lawn beside the doors stands a tall white flagpole that leans slightly to the left. Gum trees around it.
 
 **24 (3:4).** Trish behind the milk bar counter, reading glasses pushed up on her head, holding the framed photo close to her face. Her finger rests on the tall girl with the camera. The four scouts lean across the counter, holding their breath.
 
