@@ -641,7 +641,7 @@ On the jetty, arguing with a sunburnt man in a floppy bucket hat, was Sparks Ram
 
 > **FELIX'S NOTES: Sparks**
 >
-> Age: twelve. Fear: none. Sense of direction: also none. Once climbed the scout hall flagpole for a dare. Once took forty minutes to find her way back from the camp toilet.
+> Age: twelve. Fear: none. Sense of direction: also none. Once climbed the scout hall flagpole for a dare. Once took forty minutes to find her way back from the camp toilet. Secret weapon: a singing voice that could stop traffic. Only sings when she thinks nobody is listening.
 
 "I *can* paddle it on my own!" Sparks was saying. "I'm basically an expert!"
 
@@ -2775,11 +2775,13 @@ The small girl with the map. Half out of the picture, like she'd almost not been
 
 They stood outside the hall with the photo and thought about who'd been around this suburb for fifty years.
 
-"Col!" said Sparks. "Col knows everyone on the river. And he's *ancient*."
+"Trish!" said Sparks. "She knows everyone on this street. And she's *ancient*."
+
+"Or Col," said Bianca. "Col knows everyone on the river."
 
 "Or we post it online," said Hamish. "The scout group page. *Does anyone know these kids?* Someone's grandparent will know."
 
-Felix thought about Trish. The back room. The way her face had changed when Hamish said *treasure hunt*. *Everyone did that hunt*, she'd said.
+For once, Felix thought, Sparks might actually be right. He thought about Trish. The back room. The way her face had changed when Hamish said *treasure hunt*. *Everyone did that hunt*, she'd said.
 
 Everyone.
 
@@ -3665,15 +3667,17 @@ The shop went very, very quiet.
 > 4. Andy Serted shut the newspaper so nobody would.
 > 5. That was fifty years ago. And he's STILL trying.
 
-"Right," said Sparks, already standing up. "Where's the Serted Group office? Let's go and tell him we know."
+"We should go to the Serted Group office," said Bianca, already reaching for her pen. "And make a formal complaint."
+
+"Forget the office," said Sparks, already standing up. "The island. *Now.* Before he gets there first."
 
 Felix looked at the photo. The foundation stone. *1965.*
 
 *Set him on his stone, and he will point the way.*
 
-*If Felix says they need to get to the island first, turn to* **34**.
+*If Felix agrees with Sparks and heads for the island, turn to* **34**.
 
-*If Felix goes with Sparks to the Serted Group office, turn to* **E53**.
+*If Felix goes with Bianca to the Serted Group office, turn to* **E53**.
 
 ### E53: Front Desk
 
@@ -3681,11 +3685,11 @@ Felix looked at the photo. The foundation stone. *1965.*
 
 The Serted Group office was all glass and marble and echoes.
 
-"We'd like to see the Baron," said Sparks. "We know what he did."
+"We would like to make a formal complaint," said Bianca. "We know what the Baron did."
 
 The receptionist smiled a very professional smile, and said that the Baron was not available, and was there anything she could help with?
 
-"Tell him," said Sparks, "that the Platypus Patrol is ON TO HIM."
+"Tell him," said Bianca, in her most patrol-leader voice, "that the Platypus Patrol is ON TO HIM."
 
 The receptionist wrote it down.
 
@@ -4201,9 +4205,11 @@ Col ran kayak trips from the jetty, all morning. He checked every life jacket tw
 
 The Joeys did a treasure hunt that Bianca had designed, with tape on the trees. RED for urgent. BLUE for toilet. YELLOW for snacks. The yellow trail was by far the most popular.
 
+Polly spent the morning teaching Sparks to read a map. By lunchtime, Sparks had walked the whole Joey trail without getting lost once. Nearly once.
+
 Stevo brought a portable pizza oven, which nobody had asked for and everybody was glad about. Trish brought two eskies full of icy poles, and charged nobody.
 
-The 3rd Footscray and Platypus Patrols held a kayak race round the island. It was a tie. Gus said it wasn't. Bernie said it was. They are still discussing it.
+The 3rd Footscray and Platypus Patrols held a kayak race round the island. It was a tie. Gus said it wasn't. Bernie said it was. They are still discussing it. Sparks and Jaz, who had paddled the last leg side by side, didn't care who won. They were already planning a rematch, as a team, against the boys.
 
 And at a camp stove under the biggest gum tree, wearing a tall white chef's hat, was Davo.
 
@@ -4221,7 +4227,7 @@ The whole island laughed. Bernie laughed so hard he had to sit down.
 
 It was, everyone agreed, the best mac and cheese ever made.
 
-Hamish had four bowls. For research.
+Hamish had one bowl, very slowly, and gave it nine out of ten. He was saving the tenth point for Nonna's lasagne.
 
 *\[Illustration: a quiet moment by the 1965 stone. Polly fits the plaster platypus back into its hollow. Bernie stands beside her. The patrol crowds round a small new tin, putting things into it: a photo, a folded chart, an empty mac and cheese packet, a handwritten note. On the stone, a new brass plaque reads "A gift for the children of the river, forever. F. Wordsworth, 1965".\]*
 
@@ -4284,6 +4290,8 @@ It's still there. Nobody has worked it out yet.
 But someone will.
 
 *\[Illustration: the final picture. Kat's group photo, taken on a timer by the 1965 stone. Everyone squashed in together: Bernie and Polly in the middle, Davo in his chef's hat, Kat sprinting in from the side with one foot in the air, Stevo with a pizza paddle, Gus and Bernie pretending not to stand next to each other, Jaz and Dimitri, Col with a coil of rope, Trish with an icy pole, a heap of Joeys, and the Platypus Patrol at the front. Felix is in the very centre, grinning. On his scout shirt sleeve, a small new badge: the outline of a platypus, and the year 2026.\]*
+
+As the sun went down, somebody asked for a song. Sparks went red. Then she stood up on an esky and sang. Hardly anybody had ever heard her before. The whole island went quiet, and even Gus took his hat off.
 
 Kat set the camera on a timer, then ran like mad to get into the shot.
 
