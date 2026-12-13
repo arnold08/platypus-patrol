@@ -3059,7 +3059,7 @@ By the time they could stand up, it was dark, they were full of pizza, and nobod
 
 Stevo's laugh faded.
 
-"That's the sad bit," he said. "After that summer, we all sort of… drifted. My family moved to Perth. Kat broke her leg. Davo's family went up to Cairns. He runs a café up there now, still sends me a postcard every Christmas." He nodded at a postcard pinned behind him. "Bernie and Polly stayed. But something happened between them. Bernie never talked about it. Never talked about her again."
+"That's the sad bit," he said. "After that summer, we all sort of… drifted. My family moved to Perth. I came back twenty years later, because you can't get a decent pizza over there. Kat broke her leg. Davo's family went up to Cairns. He runs a café up there now, still sends me a postcard every Christmas." He nodded at a postcard pinned behind him. "Bernie and Polly stayed. But something happened between them. Bernie never talked about it. Never talked about her again."
 
 He shrugged.
 
@@ -4103,7 +4103,7 @@ At the front, beside the Baron, sat a lawyer in a very sharp suit.
 
 The lawyer was good. Felix had to admit it.
 
-"This so-called deed," she said, "is a private wish, written by an elderly man, hidden in a rock. There's no proof Mr Wordsworth meant it. There's no proof *anyone* saw him sign it. The island belongs to Serted Group."
+"This so-called deed," he said, "is a private wish, written by an elderly man, hidden in a rock. There's no proof Mr Wordsworth meant it. There's no proof *anyone* saw him sign it. The island belongs to Serted Group."
 
 The mayor looked down at the public seats. "Does anyone wish to respond?"
 
