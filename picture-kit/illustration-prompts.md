@@ -80,15 +80,15 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **E3: Dinner Duty (spot, 1:1).** Felix at the kitchen sink, staring up at a mountain of dirty dishes that nearly reaches the ceiling.
 
-**3, page 1 (3:4).** Felix pushing open the door of a dim, cool corner milk bar as the bell dings. Hamish waves from a milk crate by the freezer, finishing an ice cream. Trish, behind the counter in a floral apron, does not look up from her crossword.
+**3, page 1 (3:4).** Felix pushing open the door of a dim, cool corner milk bar as the bell dings. Hamish waves from a milk crate by the freezer, slowly licking a single ice cream on a stick. Trish, behind the counter in a floral apron, does not look up from her crossword.
 
-**3, page 2 (3:4).** Inside an old corner milk bar crammed with lolly jars and a humming freezer. Hamish, on a milk crate, holds four ice cream sticks fanned out like a magician's cards. Behind the counter, Trish, in a floral apron, does not look up from her crossword.
+**3, page 2 (3:4).** Inside an old corner milk bar crammed with lolly jars and a humming freezer. Hamish, on a milk crate, holds four plain wooden craft sticks fanned out like a magician's cards. On the counter beside the till stands a big glass jar stuffed with hundreds of clean wooden craft sticks. Behind the counter, Trish, in a floral apron, does not look up from her crossword.
 
 **E4: Bingo Night (spot, 1:1).** Felix calling bingo into a crackling microphone in a retirement home lounge while Hamish hands out biscuits. A fierce old lady guards her bingo card.
 
-**3A (3:4).** Felix at the counter handing over a crumpled banknote. Hamish tears open an ice cream. Trish raises one eyebrow. Behind her, an old faded photo of the blue boathouse.
+**3A (3:4).** Felix tipping a big glass jar of wooden craft sticks onto the counter, sticks sliding everywhere. Hamish peers at them hopefully. Trish raises one eyebrow. Behind her, an old faded photo of the blue boathouse.
 
-**E5: Brain Freeze (spot, 1:1).** Felix flat on his back on the milk bar floor clutching his forehead, surrounded by wrappers. Hamish eats another ice cream. Trish steps over Felix with a crate of milk.
+**E5: Three Hundred Sticks (spot, 1:1).** Evening in the milk bar, dark outside the window. Felix and Hamish sit on the floor surrounded by a huge sea of hundreds of wooden craft sticks, sorted into wobbly piles, an empty glass jar beside them. Hamish proudly holds up one stick with a child's crayon heart on it. Trish, in her floral apron, is switching off the lights, phone to her ear. No ice creams.
 
 **4 (3:4).** A hot street corner outside the milk bar. A battered blue scooter leans on the window. A tram stop sign reads NEXT TRAM 12 MIN. A shady river trail runs off between gum trees, and a narrow back lane disappears between fences, barbecue smoke rising. Only Felix and Hamish are here, with Trish in the doorway: Bianca and Sparks are NOT in this picture.
 

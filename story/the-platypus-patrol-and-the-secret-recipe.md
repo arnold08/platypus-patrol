@@ -379,23 +379,23 @@ The bell over the door of Trish's Milk Bar gave a tired little *ding*.
 
 Inside, it was dim and cool and smelled of newspapers and musk sticks. Trish's had been on this corner since before Felix's parents were born. It sold milk, papers, fishing bait, and about four hundred kinds of lollies nobody had ever seen anywhere else.
 
-On a milk crate by the freezer, finishing a Golden Gaytime, sat Hamish Menon.
+On a milk crate by the freezer, licking a Golden Gaytime very, very slowly, sat Hamish Menon.
 
 "FELIX!" Hamish leapt up so fast he nearly fell over. "You found me! I knew you would! Bianca said you'd go home and eat pizza."
 
 "I nearly did," said Felix.
 
-"Took you long enough," said Trish, without looking up from her crossword. "He's been here twenty minutes. Eaten three ice creams. Paid for two."
+"Took you long enough," said Trish, without looking up from her crossword. "He's been here twenty minutes. One ice cream. Tapped his watch to pay for it, then made it last the whole time. I've never seen anything like it."
 
-"I'll pay for the third one next week, Trish!"
+"You have to savour a Gaytime, Trish," said Hamish. "Otherwise what's the point?"
 
-"You said that last week."
+"Fair enough," said Trish, and went back to her crossword.
 
 Hamish turned to Felix with shining eyes. "Okay. So Bianca and Sparks went ahead to get the kayaks. Bianca said just *tell* you where to go. But that's boring. So…"
 
 With a flourish, he fanned out four wooden ice cream sticks. Each had a single word on it, in green felt-tip.
 
-"Every ice cream I finished, I wrote a word. That's the clue. Where we're meeting Sparks."
+"I borrowed these from Trish's craft jar." He nodded at a big glass jar by the till, stuffed with hundreds of clean wooden sticks for the kinder kids. "One word on each. That's the clue. Where we're meeting Sparks."
 
 Felix laid them on the counter. Trish leaned over to look, despite herself.
 
@@ -409,11 +409,11 @@ Felix shuffled them. *River house. Blue boats. House boats.* His brain made a no
 
 "Is there a fifth stick?"
 
-Hamish looked at the freezer. Then at Felix. Then at Trish.
+Hamish looked at the craft jar. Then at Felix. Then at Trish.
 
-"There *could* be," he said slowly. "If someone bought me another ice cream."
+"There *could* be," he said slowly. "Somewhere in that jar."
 
-"Absolutely not," said Trish.
+"Don't you dare tip it out," said Trish.
 
 Felix thought hard. Three possibilities.
 
@@ -421,7 +421,7 @@ The **boat hire down by the river**: a little wooden boathouse, painted bright b
 
 **Riverhouse Gardens**, up the hill: a retirement home with a blue roof and a big sign out front saying *Riverhouse*.
 
-Or there really was a fifth stick, and the answer was sitting in that freezer.
+Or there really was a fifth stick, and the answer was hiding somewhere in that jar.
 
 Hamish was bouncing on his toes. "Come on, come on, come ON!"
 
@@ -429,7 +429,7 @@ Hamish was bouncing on his toes. "Come on, come on, come ON!"
 
 *If Felix decides it's Riverhouse Gardens, turn to* **E4**.
 
-*If Felix buys more ice creams to look for a fifth stick, turn to* **3A**.
+*If Felix searches the craft jar for a fifth stick, turn to* **3A**.
 
 ### E4: Bingo Night
 
@@ -461,15 +461,15 @@ Felix had to admit it was close.
 
 *\[Illustration: Felix at the counter handing over a crumpled banknote. Hamish tears open an ice cream. Trish raises one eyebrow. Behind her, an old faded photo of the blue boathouse.\]*
 
-"Fine," sighed Felix, and dug out the twenty dollars Mum had given him for emergencies.
+"Just a quick look," said Felix, and lifted the lid off the jar.
 
-This, he decided, was an emergency.
+It was not a quick look. Sticks went everywhere.
 
-Hamish chose a Golden Gaytime and ate it in four enormous bites, wincing. He held the stick up to the light.
+Felix read them one at a time. A smiley face. A glittery star. Somebody's very bad drawing of a horse.
 
 Blank.
 
-"Hmm," said Hamish. "Maybe it's one of the *other* kinds. Like a Paddle Pop. Or a Bubble O' Bill."
+"Hmm," said Hamish. "Maybe it's *near the bottom*. Clues are always near the bottom."
 
 "Hamish," said Felix slowly. "How many words did you actually write?"
 
@@ -489,35 +489,35 @@ It clicked so loudly Felix almost heard it.
 
 "Took you long enough," said Trish, and went back to her crossword.
 
-But Hamish was already eyeing the freezer. "Wait. What if there IS a fifth word and it changes EVERYTHING? We should check. To be safe. One more. Maybe two."
+But Hamish was already eyeing the jar. "Wait. What if there IS a fifth word and it changes EVERYTHING? We should check. To be safe. The whole jar."
 
 *If Felix thanks Trish, grabs Hamish and heads for the boathouse, turn to* **4**.
 
-*If Felix agrees to "just one more" ice cream, to be safe, turn to* **E5**.
+*If Felix agrees to check the whole jar, to be safe, turn to* **E5**.
 
-### E5: Brain Freeze
+### E5: Three Hundred Sticks
 
 *\[Spot illustration: Felix flat on his back on the milk bar floor clutching his forehead, surrounded by wrappers. Hamish eats another ice cream. Trish steps over Felix with a crate of milk.\]*
 
-It wasn't one more.
+It wasn't a quick check.
 
-A Paddle Pop. A Bubble O' Bill. A Splice, because Hamish said they "felt important". To speed things up, Felix started eating some himself.
+They tipped out the whole jar and read every single stick. Then they sorted them into piles: blank, drawings, and "suspicious". Then Hamish decided the suspicious pile needed sorting too.
 
-When the twenty dollars ran out, there were eleven sticks on the counter.
+There were three hundred and twelve sticks.
 
-Ten were blank.
+Three hundred and eleven were blank, or covered in glitter.
 
-The eleventh said **WIN A FREE ICE CREAM!**
+The last one, right at the bottom, said **I LOVE MY DOG.**
 
-"YES!" shouted Hamish.
+"YES!" shouted Hamish. "A fifth word!"
 
-Felix opened his mouth to say something sensible, and the worst brain freeze in human history hit him right between the eyes.
+Felix opened his mouth to say something sensible, and noticed the window. It was dark outside.
 
-He spent the next ten minutes lying on the milk bar floor, groaning, while Trish stepped over him to serve customers.
+They spent the next half hour putting three hundred and twelve sticks back in the jar, while Trish turned off the lights around them.
 
-By the time he could stand, Trish had already rung his mum.
+By the time they'd finished, Trish had already rung his mum.
 
-Hamish claimed his free ice cream anyway.
+Hamish asked if he could keep the dog one.
 
 **THE END.** *Turn back to* **3A** *and try again.*
 
@@ -633,7 +633,7 @@ Felix came skidding up to the boathouse, the scooter squeaking and smoking sligh
 
 Hamish staggered in behind him, purple in the face.
 
-"I've… never… run… that far," Hamish gasped. "I can taste… my ice creams."
+"I've… never… run… that far," Hamish gasped. "I can taste… my ice cream. From before."
 
 The boathouse was a little wooden building painted the exact blue of a swimming pool, with kayaks stacked on racks out the front. The hand-painted sign said: **COL'S BOAT HIRE. EST. 1981. NO KNOT, NO BOAT.**
 
@@ -1035,7 +1035,7 @@ For the rest of the year, the patrol called him the Toilet Scout.
 
 The yellow path ended at a hollow log. Inside was a backpack with a laminated label:
 
-**PLATYPUS PATROL EMERGENCY SNACKS. DO NOT TOUCH. (THIS MEANS YOU, HAMISH.)**
+**PLATYPUS PATROL EMERGENCY SNACKS. DO NOT TOUCH. (THIS MEANS YOU, POSSUMS.)**
 
 "YELLOW equals SNACKS!" said Sparks.
 
