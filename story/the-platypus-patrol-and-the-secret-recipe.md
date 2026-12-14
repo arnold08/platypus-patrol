@@ -2479,9 +2479,13 @@ Felix looked at the others. Then he pressed play, and held his wrist up so every
 
 It was an old man's voice. Quiet. A little bit amused.
 
-Just three words.
+He sounded like he was smiling.
 
-"*You found it.*"
+"*Hello, Felix. It's Bernie Walsh. By my calculation, you'll have found it by now.*"
+
+Felix checked the time. They had opened the tin exactly four minutes ago.
+
+"How," whispered Hamish, "does he *do* that?"
 
 **END OF ACT TWO**
 
@@ -2497,9 +2501,9 @@ Felix didn't sleep much on Saturday night.
 
 He lay in bed and played the voice message over and over.
 
-"*You found it.*"
+"*By my calculation, you'll have found it by now.*"
 
-At 11:47pm, he finally pressed reply and whispered into his wrist: "Mr Walsh? Is that you? Who is P.T.?" He still had no idea how Bernie had got his number. Bianca swore it wasn't her. Hamish just said, "Locksmith," as if that explained everything.
+At 11:47pm, he finally pressed reply and whispered into his wrist: "Mr Walsh? Who is P.T.?" He still had no idea how Bernie had got his number. Bianca swore it wasn't her. Hamish just said, "Locksmith," as if that explained everything.
 
 Nothing.
 
@@ -2510,7 +2514,7 @@ At 6:02am, his watch buzzed. Three words:
 > **FELIX'S NOTES: Things Bernie has said to me, in total**
 >
 > 1. "Chip?"
-> 2. "You found it."
+> 2. "Hello, Felix. It's Bernie Walsh. By my calculation, you'll have found it by now." His longest speech so far.
 > 3. "Find the five." For a man with eyebrows that big, he does not say much.
 
 By ten o'clock, the whole Platypus Patrol was back at the scout hall, round the trestle table. In the middle sat the empty packet, the rusty tin, and the note.
@@ -4252,6 +4256,8 @@ Polly turned the card over in her fingers for a long time. Then she put it in he
 > It's a short word. It seems to take some people a very long time to say.
 
 Kat finally found out why he calls himself Baron. He bought the title from an ad in the back of a magazine, in 1988, for forty dollars.
+
+Felix finally asked Bernie how he'd got his number. "Patrol contact list," said Bernie. "Pinned on the scout hall noticeboard. Been there two years." Felix had walked past that noticeboard every single week.
 
 Before everyone went home, they made a new time capsule.
 
