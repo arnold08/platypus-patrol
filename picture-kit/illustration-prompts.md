@@ -354,7 +354,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 ## Epilogue
 
-**Epilogue, page 1 (3:4).** The council chamber, frozen in a moment. Felix holds the deed up high beside the planning application, the two spiky signatures side by side. Every head in the room has turned to look at the Baron, who has taken off his dark glasses for the first time.
+**Epilogue, page 1 (3:4).** The council chamber, frozen in a moment. Felix holds the deed up high beside the planning application, the two spiky signatures side by side. Every head in the room has turned to look at the Baron, who has taken off his dark glasses for the first time. The room must match the earlier council chamber picture: olive-green walls with three tall windows, rows of wooden public benches, and the Baron sitting at the table at the front beside his lawyer in a dark navy suit. Each person appears only once: one Felix (holding both papers up), and behind him the rest of the Platypus Patrol: Bianca (tall, dark wavy ponytail), Sparks (small, big curly hair in a high ponytail) and Hamish (brown skin, round face, shaggy black hair). In the crowd, Kat is taking photos with her camera, flash going off. No other children in blue scarves.
 
 **Epilogue, page 2 (3:4).** A wide, sunny double-page spread of the island, full of life. Bunting strung between the gum trees. Two barbecues smoking. A giant pot of mac and cheese bubbling on a camp stove, with Davo in a tall chef's hat stirring it. Col on the jetty handing out life jackets. Kayaks on the river. Joeys in blue running a treasure hunt marked with red, blue and yellow tape. Bernie and Polly on a bench by the 1965 stone. Kat setting up a camera on a tripod. And Felix, arriving at the landing, checking his watch.
 
