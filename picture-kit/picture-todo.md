@@ -52,4 +52,10 @@ What was wrong: Trish appears twice; Bernie is missing (Polly is wearing his nav
 
 Trish's Milk Bar is drawn as a red-brick corner shop, but in page 128 it's a small white weatherboard shop with MILK BAR painted on the front window. Attach `img/page-128.jpg` as the reference.
 
+Felix also has three arms: both arms hang at his sides, and a third hand is at his chin. Do this first, as its own edit:
+
+> Felix has an extra hand at his chin. Remove the hand at his chin, so both his arms hang down at his sides. Keep everything else exactly the same.
+
+Then the milk bar:
+
 > Change the red-brick milk bar on the right into the small white weatherboard milk bar from the attached picture, with MILK BAR painted on its front window. Keep the icy pole flag, the library, the op shop, Felix and everything else exactly the same.
