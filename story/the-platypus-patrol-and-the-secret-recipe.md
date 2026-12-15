@@ -4329,6 +4329,6 @@ Some things, it turns out, never change.
 >
 > 4. Keep in touch with your friends. And if you're late, show up anyway, and own up to it.
 >
-> And always, ALWAYS read the back of the packet.
+> 5. Mac and cheese has always been good. Even better when you follow the instructions on the back of the packet. Always, ALWAYS read the back of the packet.
 
 **THE END**
