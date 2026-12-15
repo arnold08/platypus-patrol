@@ -4319,7 +4319,15 @@ Some things, it turns out, never change.
 >
 > Things it led to: one note, one time capsule, one packet, one treasure hunt, one old photo, five old friends, one fake platypus, one real island, and two hundred sausages.
 >
-> Things I've learned: pay attention to the small stuff. Own up when you're late.
+> Things I've learned:
+>
+> 1. Pay attention to the small stuff. One small thing always leads to another.
+>
+> 2. Knowing how to find south is good. Actually finding it, in the dark, when it counts, is better. (Same goes for knots.)
+>
+> 3. Nobody solves anything on their own. Not even Bianca.
+>
+> 4. Keep in touch with your friends. And if you're late, show up anyway. Fifty years is a long time to wait to say sorry.
 >
 > And always, ALWAYS read the back of the packet.
 
