@@ -2909,7 +2909,7 @@ The bell over the framing shop door went *ting*.
 
 Every wall was covered in photos. Black and white, mostly. The suburb, decade by decade. The milk bar with a younger Trish behind the counter, looking like a startled possum. The scout hall when it was brand new. The river in flood, brown water up to the tops of the fences.
 
-A tall woman with silver hair came out from the back, wiping her hands on her apron.
+A tall woman with silver hair came out from the back, wiping her hands on a cloth.
 
 "Can I help you?"
 
