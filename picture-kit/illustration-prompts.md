@@ -292,13 +292,15 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **30, page 2 (3:4).** The reunion in the community garden, golden late afternoon. Bernie and Polly side by side on a garden bench. Kat with her camera raised. Stevo in his floury apron, mid-laugh. Felix holding up his wrist, where a cheerful old man in a café apron (Davo) waves from the smartwatch screen. In the middle of them all, on an upturned crate, a small golden platypus statue, with one chipped corner showing white underneath.
 
+**30, page 3 (3:4).** Dusk outside the 1st Riverside Scout Hall: cream weatherboard, green double doors, the leaning flagpole on the lawn, the sign above the doors. Felix crouches on the top step holding a postcard he has just pulled from the door frame. On the front of the postcard: an old photo of a red-brick scout hall with a row of scouts in green scarves. Bianca holds the platypus, wrapped in a blue scarf with brown edging. Sparks and Hamish lean in to read over Felix's shoulder.
+
 ## Act Four: The Founder's Gift
 
-**31 (3:4).** Felix's bedroom at night. Felix sits cross-legged on his bed in pyjamas, the plaster platypus on the pillow beside him, staring at his glowing smartwatch. Pinned to the wall above him: the 1976 photo, Bianca's chart of the five, and the empty mac and cheese packet.
+**31 (3:4).** Felix's bedroom at night. Felix sits cross-legged on his bed in pyjamas, the plaster platypus on the pillow beside him, checking the time on his glowing smartwatch. Pinned to the wall above him: the 1976 photo, Bianca's chart of the five, and the empty mac and cheese packet.
 
 **E49: Going It Alone (spot, 1:1).** The four scouts sitting around a desk buried in books, maps, printouts and empty chip papers, all asleep with their faces on the pile, while a calendar on the wall shows the months flying away.
 
-**E50: Bath Time (spot, 1:1).** Felix's smartwatch screen showing a photo of a yellow rubber duck painted gold with a marker-pen bill, and below it a reply from Footscray: a single laughing emoji, then "nice try".
+**E50: Bath Time (spot, 1:1).** A postcard of a red-brick scout hall lying on the scout hall doormat, turned over to show the message side: "nice try" in neat capitals, and underneath, in shaky old-man handwriting, a longer grumble. Beside it, an empty shoebox with a ribbon, its lid off.
 
 **32, page 1 (3:4).** A crowded outdoor table at the Codfather. On one side: the Platypus Patrol, with Bernie and Polly. On the other side: two Footscray scouts in green scarves, Jaz (sharp eyes, arms folded) and Dimitri (enormous, gentle, holding a pen), and Gus, a wiry old man in a green scarf glaring at Bernie. In the middle of the table: the plaster platypus beside a half-printed sheet of old newspaper. One half is crisp black ink. The other half is completely blank. The Codfather must look the same everywhere in the book: a small, old single-storey red-brick fish and chip shop beside the river path, right next to the tram stop, with a big front window and a faded red sign with cream letters reading "THE CODFATHER" (it glows at night). A few outdoor tables out the front. Never weatherboard, never a white sign.
 

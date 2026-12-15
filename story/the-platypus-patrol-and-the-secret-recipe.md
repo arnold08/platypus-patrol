@@ -3389,13 +3389,21 @@ But Bernie was laughing. A real laugh, a big one, the kind Felix hadn't known he
 
 "The final clue," said Polly slowly. "The one the Gazette never printed. The paper shut down before…" She stopped. "The *real* prize is still out there."
 
-And right then, on Felix's wrist, his watch buzzed.
+The sun was going down by the time everyone said goodbye. The patrol walked home together, the long way, past the scout hall. Felix carried the platypus, wrapped up in its old blue scarf.
 
-An unknown number.
+*\[Illustration: Dusk outside the 1st Riverside Scout Hall: cream weatherboard, green double doors, the leaning flagpole on the lawn, the sign above the doors. Felix crouches on the top step holding a postcard he has just pulled from the door frame. On the front of the postcard: an old photo of a red-brick scout hall with a row of scouts in green scarves. Bianca holds the platypus, wrapped in a blue scarf with brown edging. Sparks and Hamish lean in to read over Felix's shoulder.\]*
 
-He looked down. Everyone looked down.
+Something was tucked into the door frame.
+
+A postcard. On the front was a faded photo of another scout hall, a red-brick one, with a row of scouts in green scarves standing out the front.
+
+Felix turned it over. It was addressed, in very neat capitals, TO THE PLATYPUS PATROL.
 
 **Heard you found the Gazette's dummy. We've got the other half. — 3rd Footscray**
+
+"How do they *already* know?" said Sparks.
+
+Hamish shrugged. "Old people talk."
 
 **END OF ACT THREE**
 
@@ -3405,13 +3413,13 @@ He looked down. Everyone looked down.
 
 ### 31
 
-*\[Illustration: Felix's bedroom at night. Felix sits cross-legged on his bed in pyjamas, the plaster platypus on the pillow beside him, staring at his glowing smartwatch. Pinned to the wall above him: the 1976 photo, Bianca's chart of the five, and the empty mac and cheese packet.\]*
+*\[Illustration: Felix's bedroom at night. Felix sits cross-legged on his bed in pyjamas, the plaster platypus on the pillow beside him, checking the time on his glowing smartwatch. Pinned to the wall above him: the 1976 photo, Bianca's chart of the five, and the empty mac and cheese packet.\]*
 
 Felix did not sleep much on Sunday night either.
 
 This was becoming a habit.
 
-The plaster platypus sat on his pillow, looking smug. Felix's watch sat on his wrist, looking worse.
+The plaster platypus sat on his pillow, looking smug. The postcard sat on his bedside table, looking worse.
 
 **Heard you found the Gazette's dummy. We've got the other half. — 3rd Footscray**
 
@@ -3421,7 +3429,7 @@ The plaster platypus sat on his pillow, looking smug. Felix's watch sat on his w
 > 2. Their patrol leader is called Jaz.
 > 3. Bianca says Jaz is "fine" in the voice that means not fine.
 
-On Monday, a second message arrived. This one came from the 3rd Footscray scout leader's number, which made it feel a lot more official.
+On Monday, a second postcard turned up in the scout hall letterbox. Same red-brick hall on the front. Much neater handwriting, which made it feel a lot more official.
 
 **Our old Gus has been waiting 50 years for this. Want to put the halves together? — Jaz**
 
@@ -3463,21 +3471,21 @@ And half a clue, it turns out, is exactly as useful as no clue.
 
 ### E50: Bath Time
 
-*\[Spot illustration: Felix's smartwatch screen showing a photo of a yellow rubber duck painted gold with a marker-pen bill, and below it a reply from Footscray: a single laughing emoji, then "nice try".\]*
+*\[Spot illustration: A postcard of a red-brick scout hall lying on the scout hall doormat, turned over to show the message side: "nice try" in neat capitals, and underneath, in shaky old-man handwriting, a longer grumble. Beside it, an empty shoebox with a ribbon, its lid off.\]*
 
 They couldn't find a toy platypus. So Hamish painted a rubber duck gold and drew a bill on it with a marker.
 
-Felix took a photo and sent it.
+They put it in a shoebox with a ribbon and posted it through the 3rd Footscray scout hall letterbox, with a note: OUR HALF. YOUR TURN.
 
-The reply came in four seconds.
+The next morning, a postcard was waiting on the scout hall doormat.
 
 **nice try**
 
-Then: **Gus says the Platypus Patrol cheated at the billy-carts in 1976 as well.**
+And underneath, in shakier writing: **Gus says the Platypus Patrol cheated at the billy-carts in 1976 as well.**
 
-Then nothing. 3rd Footscray never messaged again.
+Then nothing. 3rd Footscray never wrote again.
 
-Hamish kept the duck. He calls it Gus.
+Hamish never got the duck back, either. Gus kept it. He calls it Hamish.
 
 **THE END.** *Turn back to* **31** *and try again.*
 

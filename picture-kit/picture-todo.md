@@ -21,3 +21,15 @@ Bernie's navy jacket has an American flag patch on the sleeve. It's clearly visi
 > Replace the American flag patch on the old man's navy jacket with a round scout badge. Keep everything else exactly the same.
 
 For 59, you can do this in the same session as the extra-child fix. Future batch redraws already ask for "round scout badges only, no flag patches".
+
+## New page 150 (the Footscray postcard, end of Act Three)
+
+A new page with a placeholder picture. Run it as a batch:
+
+`py submit_batch.py 150`
+
+## E50 "Bath Time" (site page 20)
+
+The story now uses a postcard instead of a smartwatch message, so the old picture of the duck photo on a watch screen no longer fits. Redraw it in the batch:
+
+`py submit_batch.py 20`
