@@ -39,3 +39,11 @@ The story now uses a postcard instead of a smartwatch message, so the old pictur
 Three small things: the clock says nearly midnight but the text says ten o'clock; the lawyer is in a grey suit (he's in a dark navy suit in 23 and 98); and the sleeping Joeys are in cream scout shirts instead of their light blue.
 
 > Change the wall clock to show ten o'clock. Make the lawyer's suit dark navy. Make the sleeping children's shirts light blue, like Joeys. Keep everything else exactly the same.
+
+## Page 26 (the final group photo, Epilogue)
+
+Too many mix-ups for an edit, so redraw it in the batch (the prompt now lists everyone once, with how they look):
+
+`py submit_batch.py 26`
+
+What was wrong: Trish appears twice; Bernie is missing (Polly is wearing his navy jacket); Stevo is drawn as a young man; Hamish and Dimitri are missing, with an extra brown-haired boy in the patrol; the Joeys are in cream shirts; the 1965 stone is a rounded headstone.
