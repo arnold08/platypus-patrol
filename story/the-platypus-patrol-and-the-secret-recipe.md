@@ -3317,7 +3317,7 @@ He went red. He kept going anyway.
 
 "Like, really late. Forty minutes. And the patrol had gone without me, and I thought, it's too late now, there's no point, I'll just go home." He took a breath. "But I didn't. I went and found them. And they didn't even care that I was late. They were just glad I came."
 
-Bianca nodded. Sparks nodded. Hamish, from behind his back, said "Mmf," which was a doughnut nod.
+Bianca nodded. Sparks nodded. Hamish nodded so hard his scarf came loose.
 
 Bernie looked at Polly. Polly looked at Bernie.
 
