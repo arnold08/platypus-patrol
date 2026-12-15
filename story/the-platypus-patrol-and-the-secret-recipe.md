@@ -4321,7 +4321,7 @@ Some things, it turns out, never change.
 >
 > Things I've learned:
 >
-> 1. Pay attention to the small stuff. One small thing always leads to another.
+> 1. Pay attention to the small stuff. One small thing can lead to another.
 >
 > 2. Knowing how to find south is good. Actually finding it, in the dark, when it counts, is better. (Same goes for knots.)
 >
