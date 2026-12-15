@@ -12,7 +12,7 @@ The pictures matter. Some clues are only in the pictures, and you'll need them l
 
 Don't read this book straight through. At the end of each page, you choose what Felix does next.
 
-It starts as an ordinary summer afternoon. But before the day is out, Felix and his patrol will stumble onto a secret buried far deeper than anyone ever guessed.
+It starts as an ordinary summer afternoon, and a simple hunt for a long-lost secret recipe. But is a recipe really all that's buried out there? Or is something deeper waiting underneath?
 
 Choose well, and guide them all the way to the bottom of it. Hit a dead end? Don't worry. Just go back and try a different path.
 
