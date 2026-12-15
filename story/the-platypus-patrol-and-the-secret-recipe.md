@@ -1588,6 +1588,10 @@ Then Sparks cracked up.
 
 Then, finally, even Bianca started laughing, so hard she had to lie down on the steps.
 
+"So that's it?" said Hamish. "We just follow the instructions on the packet?"
+
+"Boil water. Add pasta. Stir in the cheese," said Bianca, wiping her eyes. "Award-winning."
+
 "Fifty years," gasped Sparks. "Fifty YEARS for *that*? That's a good one. It can't actually be that simple. Right, Mr Walsh?"
 
 They all turned round.
