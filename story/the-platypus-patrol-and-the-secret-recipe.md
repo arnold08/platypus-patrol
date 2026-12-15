@@ -6,8 +6,6 @@ Dec 12, 2026 · @Arnold K
 
 A choose-your-own-adventure story in four acts and an epilogue. Every page ends with a choice, and each choice sends you to a new page. Sixty-one of the endings go wrong, usually in a very embarrassing way. Only one goes right.
 
-The pictures matter. Some clues are only in the pictures, and you'll need them later.
-
 ## Before You Begin
 
 Don't read this book straight through. At the end of each page, you choose what Felix does next.
@@ -479,7 +477,7 @@ Hamish's face went through several weather systems.
 
 Trish put down her pen and sighed the sigh of someone who has run a milk bar for forty years.
 
-"Love," she said. "Your mate came in earlier with a girl in a scout scarf and a clipboard. She asked me the quickest way to the boat hire." She pointed her pen at the faded photo behind her: a little blue boathouse on a riverbank, kayaks lined up out front. "Down by the river. Can't miss it."
+"Love," she said. "Your other two came in earlier. The tall one with the clipboard asked me the quickest way to the boat hire." She pointed her pen at the faded photo behind her: a little blue boathouse on a riverbank, kayaks lined up out front. "Down by the river. Can't miss it."
 
 *Blue. Boats. River. House.*
 
@@ -1965,7 +1963,7 @@ Jumper leads. A tyre gauge. A road map of Tasmania. A single driving glove.
 
 And underneath, not one Melway. *Three.* Fat and battered and soft with age, stacked like pancakes. On their covers, in faded print: **1971**. **1976**. **1981**.
 
-"Dad got a new one for the delivery van every few years, and never threw the old ones out," she said. "Why do four scouts want a fifty-year-old street directory?"
+"Dad got a new one for the delivery van every few years, and never threw the old ones out," said Trish. "Why do four scouts want a fifty-year-old street directory?"
 
 Bianca opened her mouth to say *official patrol business*.
 
@@ -3095,7 +3093,9 @@ A small woman in a wide straw hat, kneeling among the tomatoes. Weeding the same
 
 *\[Spot illustration: the four scouts at a council customer service desk, each holding a ticket with a number on it, staring up at a screen that says "NOW SERVING: 3" while their tickets say 147.\]*
 
-The council offices had a ticket machine.
+The council offices were closed. It was Sunday.
+
+On Monday after school, they went back. The council offices had a ticket machine.
 
 Their ticket said 147.
 
@@ -3105,7 +3105,7 @@ When their number was finally called, a friendly man explained that he couldn't 
 
 They filled in form CS-12.
 
-It was a Sunday, so they had to come back on Monday to hand it in.
+By then, the trail had gone cold.
 
 **THE END.** *Turn back to* **27** *and try again.*
 
@@ -3467,7 +3467,7 @@ They read every book in the school library about Melbourne. They drew forty-two 
 
 Without the rest of the clue, all they had was a plaster platypus with a chipped tail. It stared at them every night, looking smug.
 
-By the end of term, 3rd Footscray had stopped messaging.
+By the end of term, 3rd Footscray had stopped writing.
 
 And half a clue, it turns out, is exactly as useful as no clue.
 
@@ -4271,6 +4271,12 @@ Kat finally found out why he calls himself Baron. He bought the title from an ad
 
 Felix finally asked Bernie how he'd got his number. "Patrol contact list," said Bernie. "Pinned on the scout hall noticeboard. Been there two years." Felix had walked past that noticeboard every single week.
 
+As the sun went down, somebody asked for a song. Sparks went red. Then she stood up on an esky and sang. Hardly anybody had ever heard her before. The whole island went quiet, and even Gus took his hat off.
+
+Kat set the camera on a timer, then ran like mad to get into the shot.
+
+Some things, it turns out, never change.
+
 Before everyone went home, they made a new time capsule.
 
 Not buried, this time. (Digging holes on the island is against the rules. Everybody knows that.)
@@ -4287,7 +4293,7 @@ And a note, in Felix's handwriting.
 
 *From the Platypus Patrol: Bianca, Sparks, Hamish and Felix. Also Bernie, Davo, Kat, Stevo and Polly. Also Jaz and Dimitri. Also Gus, sort of.*
 
-They put the tin inside the hollow in the 1965 stone. Polly set the plaster platypus back in its place on top, and Felix turned it, one quarter turn, until the bill pointed upriver.
+They put the tin inside the hollow in the 1965 stone. Polly set the plaster platypus back in its place on top, and Felix turned it, one quarter turn, until the bill pointed back toward the river.
 
 *Clunk.*
 
@@ -4310,12 +4316,6 @@ It's still there. Nobody has worked it out yet.
 But someone will.
 
 *\[Illustration: the final picture. Kat's group photo, taken on a timer by the 1965 stone. Everyone squashed in together: Bernie and Polly in the middle, Davo in his chef's hat, Kat sprinting in from the side with one foot in the air, Stevo with a pizza paddle, Gus and Bernie pretending not to stand next to each other, Jaz and Dimitri, Col with a coil of rope, Trish with an icy pole, a heap of Joeys, and the Platypus Patrol at the front. Felix is in the very centre, grinning. On his scout shirt sleeve, a small new badge: the outline of a platypus, and the year 2026.\]*
-
-As the sun went down, somebody asked for a song. Sparks went red. Then she stood up on an esky and sang. Hardly anybody had ever heard her before. The whole island went quiet, and even Gus took his hat off.
-
-Kat set the camera on a timer, then ran like mad to get into the shot.
-
-Some things, it turns out, never change.
 
 > **FELIX'S NOTES: The last one**
 >
