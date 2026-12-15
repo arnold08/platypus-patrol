@@ -3273,7 +3273,7 @@ An old man in a navy jacket was standing there. Eyebrows like two caterpillars. 
 
 "Polly," said Bernie. He didn't come in.
 
-Nobody said anything. A bee went past, loudly. Hamish, very slowly, put his doughnut behind his back.
+Nobody said anything. A bee went past, loudly.
 
 Felix suddenly understood why Bernie had sent that voice message. Why he'd been one step behind them the whole time. Bernie hadn't been testing them. He'd been *hoping*.
 

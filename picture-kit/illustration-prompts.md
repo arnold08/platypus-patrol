@@ -284,7 +284,7 @@ For prompts marked "Night palette", add: "Night palette of deep blues and teal w
 
 **29, page 1 (3:4).** Polly sitting on an upturned bucket outside her potting shed, holding the 1976 photo in both hands, her straw hat pushed back. The four scouts sit on the grass around her. At the garden gate behind them, unnoticed, stands an old man in a navy jacket with a 1976 badge on the sleeve.
 
-**29, page 2 (3:4).** The garden gate, frozen moment: Bernie on the outside in his navy jacket, Polly on the inside on her upturned bucket, neither moving. The four scouts are caught in between. Hamish is slowly hiding a doughnut behind his back.
+**29, page 2 (3:4).** The garden gate, frozen moment: Bernie on the outside in his navy jacket, Polly on the inside on her upturned bucket, neither moving. The four scouts are caught in between.
 
 **E48: Fifty More Years (spot, 1:1).** The four scouts walking away down the path by the river at sunset. Behind them, in the distance, the community garden gate. Bernie stands on one side of it, Polly on the other, neither moving.
 
