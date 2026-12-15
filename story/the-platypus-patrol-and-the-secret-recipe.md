@@ -12,7 +12,9 @@ The pictures matter. Some clues are only in the pictures, and you'll need them l
 
 Don't read this book straight through. At the end of each page, you choose what Felix does next.
 
-Choose well, and guide Felix and his patrol to a fifty-year-old secret. Hit a dead end? Don't worry. Just go back and try a different path.
+It starts as an ordinary summer afternoon. But before the day is out, Felix and his patrol will stumble onto a secret buried far deeper than anyone ever guessed.
+
+Choose well, and guide them all the way to the bottom of it. Hit a dead end? Don't worry. Just go back and try a different path.
 
 ## Act One: The Secret Recipe
 
