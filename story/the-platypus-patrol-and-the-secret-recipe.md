@@ -12,9 +12,7 @@ The pictures matter. Some clues are only in the pictures, and you'll need them l
 
 Don't read this book straight through. At the end of each page, you choose what Felix does next.
 
-Choose well, and guide Felix and his patrol to a fifty-year-old secret.
-
-Look closely at the pictures. Not everything Felix notices is written down.
+Choose well, and guide Felix and his patrol to a fifty-year-old secret. Hit a dead end? Don't worry. Just go back and try a different path.
 
 ## Act One: The Secret Recipe
 
