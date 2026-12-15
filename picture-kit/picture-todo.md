@@ -33,3 +33,9 @@ A new page with a placeholder picture. Run it as a batch:
 The story now uses a postcard instead of a smartwatch message, so the old picture of the duck photo on a watch screen no longer fits. Redraw it in the batch:
 
 `py submit_batch.py 20`
+
+## Page 107 (E61 "Objection", council meeting runs late)
+
+Three small things: the clock says nearly midnight but the text says ten o'clock; the lawyer is in a grey suit (he's in a dark navy suit in 23 and 98); and the sleeping Joeys are in cream scout shirts instead of their light blue.
+
+> Change the wall clock to show ten o'clock. Make the lawyer's suit dark navy. Make the sleeping children's shirts light blue, like Joeys. Keep everything else exactly the same.

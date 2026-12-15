@@ -4155,7 +4155,7 @@ The lawyer smiled.
 
 "Anyone can write a date on a piece of paper," he said. "Or carve it into a rock."
 
-She talked for another forty minutes. About dates. About rocks. About the legal meaning of the word *forever*.
+He talked for another forty minutes. About dates. About rocks. About the legal meaning of the word *forever*.
 
 By ten o'clock, the Joeys were asleep in a heap, and the mayor announced that the council would need more time to consider the matter.
 
