@@ -14,6 +14,10 @@ There's an extra child at the bottom of the picture, seen from behind. Hamish is
 
 > Remove the child at the bottom centre, seen from behind with dark hair and a blue scarf, and fill the space with grass and garden. Keep everything else exactly the same.
 
-Optional, in the same session: Bernie's jacket has an American flag patch on the sleeve. It shows up in several pictures (32, 59, 98 and others).
+## Bernie's American flag patch (several pages)
 
-> Replace the American flag patch on the old man's sleeve with a round scout badge. Keep everything else exactly the same.
+Bernie's navy jacket has an American flag patch on the sleeve. It's clearly visible on pages **25, 32, 38, 59, 60, 62 and 98**. Do each one in the Gemini app:
+
+> Replace the American flag patch on the old man's navy jacket with a round scout badge. Keep everything else exactly the same.
+
+For 59, you can do this in the same session as the extra-child fix. Future batch redraws already ask for "round scout badges only, no flag patches".
