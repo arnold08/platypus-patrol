@@ -8,7 +8,7 @@ A choose-your-own-adventure story in four acts and an epilogue. Every page ends 
 
 The pictures matter. Some clues are only in the pictures, and you'll need them later.
 
-## Warning!
+## Before You Begin
 
 Don't read this book straight through. At the end of each page, you choose what Felix does next.
 
