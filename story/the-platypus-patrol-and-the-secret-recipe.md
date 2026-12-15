@@ -4327,7 +4327,7 @@ Some things, it turns out, never change.
 >
 > 3. Nobody solves anything on their own. Not even Bianca.
 >
-> 4. Keep in touch with your friends. And if you're late, show up anyway, and own up to it. Fifty years is a long time to wait to say sorry.
+> 4. Keep in touch with your friends. And if you're late, show up anyway, and own up to it.
 >
 > And always, ALWAYS read the back of the packet.
 
