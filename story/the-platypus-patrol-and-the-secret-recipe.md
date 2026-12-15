@@ -3275,7 +3275,7 @@ An old man in a navy jacket was standing there. Eyebrows like two caterpillars. 
 
 Nobody said anything. A bee went past, loudly. Hamish, very slowly, put his doughnut behind his back.
 
-Felix suddenly understood who had sent the voice message. Who had been one step behind them the whole time. Bernie hadn't been testing them. He'd been *hoping*.
+Felix suddenly understood why Bernie had sent that voice message. Why he'd been one step behind them the whole time. Bernie hadn't been testing them. He'd been *hoping*.
 
 He'd just never been brave enough to come through the gate on his own.
 
