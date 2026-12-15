@@ -47,3 +47,9 @@ Too many mix-ups for an edit, so redraw it in the batch (the prompt now lists ev
 `py submit_batch.py 26`
 
 What was wrong: Trish appears twice; Bernie is missing (Polly is wearing his navy jacket); Stevo is drawn as a young man; Hamish and Dimitri are missing, with an extra brown-haired boy in the patrol; the Joeys are in cream shirts; the 1965 stone is a rounded headstone.
+
+## Page 45 (scene 12, three places with old stuff)
+
+Trish's Milk Bar is drawn as a red-brick corner shop, but in page 128 it's a small white weatherboard shop with MILK BAR painted on the front window. Attach `img/page-128.jpg` as the reference.
+
+> Change the red-brick milk bar on the right into the small white weatherboard milk bar from the attached picture, with MILK BAR painted on its front window. Keep the icy pole flag, the library, the op shop, Felix and everything else exactly the same.
